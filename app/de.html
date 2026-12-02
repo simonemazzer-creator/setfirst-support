@@ -3264,7 +3264,7 @@ ${P}
   function LG() { /* global SF_LANG */ var l = typeof SF_LANG !== 'undefined' ? SF_LANG : window.SF_LANG; return LGS.indexOf(l) >= 0 ? l : 'en'; }
   var T = {
     it: {
-      mach: "Macchina (costo orario)", auto: "stima automatica", adv: "Parametri di lavorazione", advNote: "Valori usati per stimare i tempi dal solido. Mettili come lavori tu sulle tue macchine: restano salvati per ogni materiale.", pV: "Sgrossatura (cm³/min)", pA: "Finitura (cm²/min)", pLu: "Carico/scarico a pezzo (min)", pLuF: "Carico/scarico per piazzamento (min)", pCam: "CAM/programma (min)", pSet: "Attrezzaggio (min)", pSetF: "Attrezzaggio per piazzamento (min)", advReset: "Rimetti i valori di partenza", 
+      rateNote: "Il costo orario è quello di Officina › Macchine › Costi orari: se lo cambi qui cambia anche lì.", rateL: "Costo orario (€/h)", mach: "Macchina (costo orario)", auto: "stima automatica", adv: "Parametri di lavorazione", advNote: "Valori usati per stimare i tempi dal solido. Mettili come lavori tu sulle tue macchine: restano salvati per ogni materiale.", pV: "Sgrossatura (cm³/min)", pA: "Finitura (cm²/min)", pLu: "Carico/scarico a pezzo (min)", pLuF: "Carico/scarico per piazzamento (min)", pCam: "CAM/programma (min)", pSet: "Attrezzaggio (min)", pSetF: "Attrezzaggio per piazzamento (min)", advReset: "Rimetti i valori di partenza", 
       btn: '⬆ Preventivo da file', title: 'Preventivo da file',
       lead: 'Carica disegni e programmi insieme: STEP, STL o IGES per tornio e fresa, DXF per il laser, programmi ISO per i tempi veri. Per ogni pezzo calcolo grezzo, tempi e prezzo: controlli e crei il preventivo.',
       pick: 'Scegli i file', drop: 'oppure trascinali qui', reading: 'Leggo ', of: ' di ',
@@ -3288,7 +3288,7 @@ ${P}
       mats: { acc: 'Acciaio al carbonio (C40, S355)', leg: 'Acciaio legato (42CrMo4)', inox: 'Inox (AISI 304/316)', all: 'Alluminio', ott: 'Ottone', ghisa: 'Ghisa', ti: 'Titanio', pl: 'Plastica (POM, PA)' }
     },
     en: {
-      mach: "Machine (hourly cost)", auto: "automatic estimate", adv: "Machining parameters", advNote: "Values used to estimate times from the solid. Set them the way you work on your machines: they are saved for each material.", pV: "Roughing (cm³/min)", pA: "Finishing (cm²/min)", pLu: "Load/unload per part (min)", pLuF: "Load/unload per setup (min)", pCam: "CAM/programming (min)", pSet: "Setup (min)", pSetF: "Setup per fixture (min)", advReset: "Back to starting values", 
+      rateNote: "The hourly cost is the one in Shop › Machines › Hourly costs: change it here and it changes there too.", rateL: "Hourly cost (€/h)", mach: "Machine (hourly cost)", auto: "automatic estimate", adv: "Machining parameters", advNote: "Values used to estimate times from the solid. Set them the way you work on your machines: they are saved for each material.", pV: "Roughing (cm³/min)", pA: "Finishing (cm²/min)", pLu: "Load/unload per part (min)", pLuF: "Load/unload per setup (min)", pCam: "CAM/programming (min)", pSet: "Setup (min)", pSetF: "Setup per fixture (min)", advReset: "Back to starting values", 
       btn: '⬆ Quote from files', title: 'Quote from files',
       lead: 'Upload drawings and programs together: STEP, STL or IGES for turning and milling, DXF for the laser, ISO programs for real times. For each part I work out stock, times and price: you check and create the quote.',
       pick: 'Choose files', drop: 'or drop them here', reading: 'Reading ', of: ' of ',
@@ -3312,7 +3312,7 @@ ${P}
       mats: { acc: 'Carbon steel (C45, S355)', leg: 'Alloy steel (42CrMo4)', inox: 'Stainless (304/316)', all: 'Aluminium', ott: 'Brass', ghisa: 'Cast iron', ti: 'Titanium', pl: 'Plastic (POM, PA)' }
     },
     de: {
-      mach: "Maschine (Stundensatz)", auto: "automatische Schätzung", adv: "Bearbeitungsparameter", advNote: "Werte zur Zeitschätzung aus dem Modell. Stelle sie so ein, wie du auf deinen Maschinen arbeitest: sie werden je Werkstoff gespeichert.", pV: "Schruppen (cm³/min)", pA: "Schlichten (cm²/min)", pLu: "Be-/Entladen pro Teil (min)", pLuF: "Be-/Entladen pro Aufspannung (min)", pCam: "CAM/Programm (min)", pSet: "Rüsten (min)", pSetF: "Rüsten pro Aufspannung (min)", advReset: "Startwerte wiederherstellen", 
+      rateNote: "Der Stundensatz ist der aus Werkstatt › Maschinen › Stundensätze: änderst du ihn hier, ändert er sich auch dort.", rateL: "Stundensatz (€/h)", mach: "Maschine (Stundensatz)", auto: "automatische Schätzung", adv: "Bearbeitungsparameter", advNote: "Werte zur Zeitschätzung aus dem Modell. Stelle sie so ein, wie du auf deinen Maschinen arbeitest: sie werden je Werkstoff gespeichert.", pV: "Schruppen (cm³/min)", pA: "Schlichten (cm²/min)", pLu: "Be-/Entladen pro Teil (min)", pLuF: "Be-/Entladen pro Aufspannung (min)", pCam: "CAM/Programm (min)", pSet: "Rüsten (min)", pSetF: "Rüsten pro Aufspannung (min)", advReset: "Startwerte wiederherstellen", 
       btn: '⬆ Angebot aus Dateien', title: 'Angebot aus Dateien',
       lead: 'Lade Zeichnungen und Programme zusammen hoch: STEP, STL oder IGES für Drehen und Fräsen, DXF für den Laser, ISO-Programme für echte Zeiten. Für jedes Teil berechne ich Rohteil, Zeiten und Preis: du prüfst und erstellst das Angebot.',
       pick: 'Dateien wählen', drop: 'oder hierher ziehen', reading: 'Lese ', of: ' von ',
@@ -3336,7 +3336,7 @@ ${P}
       mats: { acc: 'Baustahl (C45, S355)', leg: 'Legierter Stahl (42CrMo4)', inox: 'Edelstahl (1.4301/1.4404)', all: 'Aluminium', ott: 'Messing', ghisa: 'Guss', ti: 'Titan', pl: 'Kunststoff (POM, PA)' }
     },
     fr: {
-      mach: "Machine (coût horaire)", auto: "estimation automatique", adv: "Paramètres d’usinage", advNote: "Valeurs utilisées pour estimer les temps depuis le solide. Règle-les comme tu travailles sur tes machines : elles sont gardées pour chaque matière.", pV: "Ébauche (cm³/min)", pA: "Finition (cm²/min)", pLu: "Chargement/déchargement par pièce (min)", pLuF: "Chargement/déchargement par montage (min)", pCam: "CAM/programme (min)", pSet: "Réglage (min)", pSetF: "Réglage par montage (min)", advReset: "Revenir aux valeurs de départ", 
+      rateNote: "Le coût horaire est celui d’Atelier › Machines › Coûts horaires : si tu le changes ici, il change aussi là-bas.", rateL: "Coût horaire (€/h)", mach: "Machine (coût horaire)", auto: "estimation automatique", adv: "Paramètres d’usinage", advNote: "Valeurs utilisées pour estimer les temps depuis le solide. Règle-les comme tu travailles sur tes machines : elles sont gardées pour chaque matière.", pV: "Ébauche (cm³/min)", pA: "Finition (cm²/min)", pLu: "Chargement/déchargement par pièce (min)", pLuF: "Chargement/déchargement par montage (min)", pCam: "CAM/programme (min)", pSet: "Réglage (min)", pSetF: "Réglage par montage (min)", advReset: "Revenir aux valeurs de départ", 
       btn: '⬆ Devis depuis des fichiers', title: 'Devis depuis des fichiers',
       lead: 'Charge plans et programmes ensemble : STEP, STL ou IGES pour le tournage et le fraisage, DXF pour le laser, programmes ISO pour les vrais temps. Pour chaque pièce je calcule brut, temps et prix : tu vérifies et tu crées le devis.',
       pick: 'Choisir les fichiers', drop: 'ou glisse-les ici', reading: 'Lecture ', of: ' sur ',
@@ -3360,7 +3360,7 @@ ${P}
       mats: { acc: 'Acier au carbone (C45, S355)', leg: 'Acier allié (42CrMo4)', inox: 'Inox (304/316)', all: 'Aluminium', ott: 'Laiton', ghisa: 'Fonte', ti: 'Titane', pl: 'Plastique (POM, PA)' }
     },
     es: {
-      mach: "Máquina (coste horario)", auto: "estimación automática", adv: "Parámetros de mecanizado", advNote: "Valores usados para estimar los tiempos desde el sólido. Ponlos como trabajas en tus máquinas: se guardan para cada material.", pV: "Desbaste (cm³/min)", pA: "Acabado (cm²/min)", pLu: "Carga/descarga por pieza (min)", pLuF: "Carga/descarga por amarre (min)", pCam: "CAM/programa (min)", pSet: "Preparación (min)", pSetF: "Preparación por amarre (min)", advReset: "Volver a los valores iniciales", 
+      rateNote: "El coste horario es el de Taller › Máquinas › Costes horarios: si lo cambias aquí, cambia también allí.", rateL: "Coste horario (€/h)", mach: "Máquina (coste horario)", auto: "estimación automática", adv: "Parámetros de mecanizado", advNote: "Valores usados para estimar los tiempos desde el sólido. Ponlos como trabajas en tus máquinas: se guardan para cada material.", pV: "Desbaste (cm³/min)", pA: "Acabado (cm²/min)", pLu: "Carga/descarga por pieza (min)", pLuF: "Carga/descarga por amarre (min)", pCam: "CAM/programa (min)", pSet: "Preparación (min)", pSetF: "Preparación por amarre (min)", advReset: "Volver a los valores iniciales", 
       btn: '⬆ Presupuesto desde archivos', title: 'Presupuesto desde archivos',
       lead: 'Carga planos y programas a la vez: STEP, STL o IGES para torno y fresadora, DXF para el láser, programas ISO para los tiempos reales. Para cada pieza calculo bruto, tiempos y precio: tú lo revisas y creas el presupuesto.',
       pick: 'Elegir archivos', drop: 'o arrástralos aquí', reading: 'Leyendo ', of: ' de ',
@@ -3599,7 +3599,8 @@ ${P}
     h += '<div class="qff-kv">' + kv.map(function (x) { return '<span>' + esc(x[0]) + ': <b>' + esc(x[1]) + '</b></span>'; }).join('') + '</div>';
     var rr = rowRate(it), rs = rates();
     h += '<div class="qff-grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">' +
-      (rs.length ? '<label>' + t('mach') + sel('qm_' + k, rs.map(function (x) { return [x.id, (x.name || x.id) + ' · ' + f(I().Vt(x), 0) + ' €/h']; }), rr.row ? rr.row.id : '') + '</label>' : '') +
+      (rs.length ? '<label>' + t('mach') + sel('qm_' + k, rs.map(function (x) { return [x.id, x.name || x.id]; }), rr.row ? rr.row.id : '') + '</label>' : '') +
+      (rr.row ? '<label>' + t('rateL') + inp('qr_' + k, f(rr.cost, 2)) + '</label>' : '') +
       '<label>' + t('tpz') + inp('qt_' + k, f(it.t, 2)) + '<small id="qh_' + k + '">' + esc((it.edT ? '' : t('auto') + ' · ') + '= ' + hms(it.t)) + '</small></label>' +
       (it.kind === 'fr' ? '<label>' + t('setups') + inp('qs_' + k, it.setups, '', 'numeric') + '</label>' : '') +
       '<label>' + t('fix') + inp('qf_' + k, f(it.fix, 0), '', 'numeric') + '</label></div>';
@@ -3619,6 +3620,7 @@ ${P}
       h += '<div class="qff-box"><b class="h">' + esc(t('laser')) + '</b><div class="qff-grid"><label>' + t('lzMat') + sel('qffLzM', ra.map(function (m, i) { return [i, m[1]]; }), r.lzM) + '</label><label>' + t('lzT') + inp('qffLzS', f(r.lzS, 1)) + '</label><label>' + t('lzSheet') + inp('qffLzSh', f(r.lzSW) + ' × ' + f(r.lzSH), '', 'text') + '</label></div><div class="note" style="margin:0">' + esc(t('lzNote')) + '</div></div>';
     }
     h += S.items.length ? S.items.map(itemHtml).join('') : '<div class="note">' + esc(t('empty')) + '</div>';
+    if (S.items.some(function (x) { return x.kind === 'tn' || x.kind === 'fr'; })) h += '<div class="note">' + esc(t('rateNote')) + '</div>';
     if (S.items.some(function (x) { return x.geo; })) {
       var m = mat();
       h += '<details class="qff-box"' + (S.adv ? ' open' : '') + ' id="qffAdv"><summary style="cursor:pointer;font-weight:700">' + esc(t('adv')) + '</summary><div class="note">' + esc(t('advNote')) + '</div>' +
@@ -3677,7 +3679,8 @@ ${P}
     if (m) {
       var it = S.items[+m[2]]; if (!it) return;
       if (m[1] === 'k') { if (!commit) return; it.kind = v; it.edT = it.edS = it.edF = false; it.rid = null; refresh(it); draw(); return; }
-      if (m[1] === 'm') { it.rid = v; upd(+m[2]); return; }
+      if (m[1] === 'm') { it.rid = v; var rw = rowRate(it), ri = document.getElementById('qr_' + m[2]); if (ri) ri.value = f(rw.cost, 2); upd(+m[2]); return; }
+      if (m[1] === 'r') { var x0 = num(v), row = rowRate(it).row; if (!row || String(v).trim() === '' || !(x0 >= 0)) return; row.cost = x0; I().ze(); S.items.forEach(function (o, k2) { if (k2 !== +m[2]) { var oi = document.getElementById('qr_' + k2), orr = rowRate(o); if (oi && orr.row === row) oi.value = f(x0, 2); } upd(k2); }); return; }
       if (m[1] === 't') { if (String(v).trim() === '') return; it.t = mins(v); it.edT = true; }
       if (m[1] === 's') { var su = Math.round(num(v)); if (!(su >= 1)) return; it.setups = su; it.edS = true; if (!it.edF && !it.iso) it.fix = fixFor('fr', su); }
       if (m[1] === 'f') { if (String(v).trim() === '') return; it.fix = num(v); it.edF = true; }
