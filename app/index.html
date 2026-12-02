@@ -4158,7 +4158,7 @@ ${P}
   function LG() { /* global SF_LANG */ var l = typeof SF_LANG !== 'undefined' ? SF_LANG : window.SF_LANG; return LGS.indexOf(l) >= 0 ? l : 'en'; }
   var T = {
     it: {
-      opUdrill: "Foratura a inserti", opTap: "Maschiatura", ph2: "2ª fase fresatura", opReclamp: "Ripresa del pezzo", opThread: "Filettatura", thInt: "interna", opLoadM: "Carico manuale a battuta", loadL: "Carico al tornio", loadBar: "da barra (spingibarra, troncatura)", loadMan: "spezzoni a mano, a battuta", pLm: "Carico manuale a battuta (min)", rowMat: "Materiale del pezzo", matGen: "come sopra", finW: "finitura ", pdfNoDims: "nel PDF non trovo le misure: carica anche lo STEP con lo stesso nome", cVr: "Vc sgrossatura (m/min)", cFr: "Avanzamento sgross. (mm/giro)", cAp: "Passata (mm)", cVf: "Vc finitura (m/min)", cFf: "Avanzamento fin. (mm/giro)", cVd: "Vc foratura (m/min)", cFd: "Avanzamento foratura (mm/giro)", cRpm: "Giri max mandrino", cTc: "Cambio utensile + avvicinamento (min)", opFace: "Sfacciatura", opRough: "Sgrossatura esterna", opFin: "Finitura profilo", opGroove: "Gole", opCenter: "Centrino", opDrill: "Foratura", opBore: "Alesatura interna", opInFin: "Finitura interna e smussi", opCut: "Troncatura", opTools: "Cambi utensile e avvicinamenti", opLoad: "Avanzamento barra / carico", ops: "Lavorazioni stimate", srcCam: "lavorazioni dal solido", rateNote: "Il costo orario è quello di Officina › Macchine › Costi orari: se lo cambi qui cambia anche lì.", rateL: "Costo orario (€/h)", mach: "Macchina (costo orario)", auto: "stima automatica", adv: "Parametri di lavorazione", advNote: "Valori usati per stimare i tempi dal solido. Mettili come lavori tu sulle tue macchine: restano salvati per ogni materiale.", pV: "Sgrossatura (cm³/min)", pA: "Finitura (cm²/min)", pLu: "Carico/scarico a pezzo (min)", pLuF: "Carico/scarico per piazzamento (min)", pCam: "CAM/programma (min)", pSet: "Attrezzaggio (min)", pSetF: "Attrezzaggio per piazzamento (min)", advReset: "Rimetti i valori di partenza", 
+      flatBar: "piatto ", opPocketF: "Riprese degli spigoli", sheetBlank: "lamiera sp. ", op3d: "Superfici 3D", setupN: "° piazzamento", opFaceM: "Spianatura", opContour: "Contornatura esterna", opPocket: "Gradini e tasche", opHoleM: "Foro fresato", opChamf: "Smussi", opLoadF: "Carico e staffaggio", opUdrill: "Foratura a inserti", opTap: "Maschiatura", ph2: "2ª fase fresatura", opReclamp: "Ripresa del pezzo", opThread: "Filettatura", thInt: "interna", opLoadM: "Carico manuale a battuta", loadL: "Carico al tornio", loadBar: "da barra (spingibarra, troncatura)", loadMan: "spezzoni a mano, a battuta", pLm: "Carico manuale a battuta (min)", rowMat: "Materiale del pezzo", matGen: "come sopra", finW: "finitura ", pdfNoDims: "nel PDF non trovo le misure: carica anche lo STEP con lo stesso nome", cVr: "Vc sgrossatura (m/min)", cFr: "Avanzamento sgross. (mm/giro)", cAp: "Passata (mm)", cVf: "Vc finitura (m/min)", cFf: "Avanzamento fin. (mm/giro)", cVd: "Vc foratura (m/min)", cFd: "Avanzamento foratura (mm/giro)", cRpm: "Giri max mandrino", cTc: "Cambio utensile + avvicinamento (min)", opFace: "Sfacciatura", opRough: "Sgrossatura esterna", opFin: "Finitura profilo", opGroove: "Gole", opCenter: "Centrino", opDrill: "Foratura", opBore: "Alesatura interna", opInFin: "Finitura interna e smussi", opCut: "Troncatura", opTools: "Cambi utensile e avvicinamenti", opLoad: "Avanzamento barra / carico", ops: "Lavorazioni stimate", srcCam: "lavorazioni dal solido", rateNote: "Il costo orario è quello di Officina › Macchine › Costi orari: se lo cambi qui cambia anche lì.", rateL: "Costo orario (€/h)", mach: "Macchina (costo orario)", auto: "stima automatica", adv: "Parametri di lavorazione", advNote: "Valori usati per stimare i tempi dal solido. Mettili come lavori tu sulle tue macchine: restano salvati per ogni materiale.", pV: "Sgrossatura (cm³/min)", pA: "Finitura (cm²/min)", pLu: "Carico/scarico a pezzo (min)", pLuF: "Carico/scarico per piazzamento (min)", pCam: "CAM/programma (min)", pSet: "Attrezzaggio (min)", pSetF: "Attrezzaggio per piazzamento (min)", advReset: "Rimetti i valori di partenza", 
       btn: '⬆ Preventivo da file', title: 'Preventivo da file',
       lead: 'Carica disegni e programmi insieme: STEP, STL o IGES per tornio e fresa, DXF per il laser, programmi ISO per i tempi veri, PDF dei disegni per materiale e descrizione. Per ogni pezzo calcolo grezzo, tempi e prezzo: controlli e crei il preventivo.',
       pick: 'Scegli i file', drop: 'oppure trascinali qui', reading: 'Leggo ', of: ' di ',
@@ -4182,7 +4182,7 @@ ${P}
       mats: { acc: 'Acciaio al carbonio (C40, S355)', leg: 'Acciaio legato (42CrMo4)', inox: 'Inox (AISI 304/316)', all: 'Alluminio', ott: 'Ottone', ghisa: 'Ghisa', ti: 'Titanio', pl: 'Plastica (POM, PA)' }
     },
     en: {
-      opUdrill: "Insert drilling", opTap: "Tapping", ph2: "2nd op milling", opReclamp: "Re-clamping the part", opThread: "Threading", thInt: "internal", opLoadM: "Manual loading against stop", loadL: "Lathe loading", loadBar: "from bar (bar feeder, part-off)", loadMan: "blanks by hand, against stop", pLm: "Manual loading against stop (min)", rowMat: "Part material", matGen: "as above", finW: "finish ", pdfNoDims: "no dimensions found in the PDF: load the STEP with the same name too", cVr: "Roughing Vc (m/min)", cFr: "Roughing feed (mm/rev)", cAp: "Depth of cut (mm)", cVf: "Finishing Vc (m/min)", cFf: "Finishing feed (mm/rev)", cVd: "Drilling Vc (m/min)", cFd: "Drilling feed (mm/rev)", cRpm: "Max spindle rpm", cTc: "Tool change + approach (min)", opFace: "Facing", opRough: "External roughing", opFin: "Profile finishing", opGroove: "Grooves", opCenter: "Centre drill", opDrill: "Drilling", opBore: "Internal boring", opInFin: "Internal finishing and chamfers", opCut: "Part-off", opTools: "Tool changes and approaches", opLoad: "Bar feed / loading", ops: "Estimated operations", srcCam: "operations from solid", rateNote: "The hourly cost is the one in Shop › Machines › Hourly costs: change it here and it changes there too.", rateL: "Hourly cost (€/h)", mach: "Machine (hourly cost)", auto: "automatic estimate", adv: "Machining parameters", advNote: "Values used to estimate times from the solid. Set them the way you work on your machines: they are saved for each material.", pV: "Roughing (cm³/min)", pA: "Finishing (cm²/min)", pLu: "Load/unload per part (min)", pLuF: "Load/unload per setup (min)", pCam: "CAM/programming (min)", pSet: "Setup (min)", pSetF: "Setup per fixture (min)", advReset: "Back to starting values", 
+      flatBar: "flat bar ", opPocketF: "Corner rest machining", sheetBlank: "sheet t. ", op3d: "3D surfaces", setupN: " setup", opFaceM: "Face milling", opContour: "Outer contour", opPocket: "Steps and pockets", opHoleM: "Milled hole", opChamf: "Chamfers", opLoadF: "Loading and clamping", opUdrill: "Insert drilling", opTap: "Tapping", ph2: "2nd op milling", opReclamp: "Re-clamping the part", opThread: "Threading", thInt: "internal", opLoadM: "Manual loading against stop", loadL: "Lathe loading", loadBar: "from bar (bar feeder, part-off)", loadMan: "blanks by hand, against stop", pLm: "Manual loading against stop (min)", rowMat: "Part material", matGen: "as above", finW: "finish ", pdfNoDims: "no dimensions found in the PDF: load the STEP with the same name too", cVr: "Roughing Vc (m/min)", cFr: "Roughing feed (mm/rev)", cAp: "Depth of cut (mm)", cVf: "Finishing Vc (m/min)", cFf: "Finishing feed (mm/rev)", cVd: "Drilling Vc (m/min)", cFd: "Drilling feed (mm/rev)", cRpm: "Max spindle rpm", cTc: "Tool change + approach (min)", opFace: "Facing", opRough: "External roughing", opFin: "Profile finishing", opGroove: "Grooves", opCenter: "Centre drill", opDrill: "Drilling", opBore: "Internal boring", opInFin: "Internal finishing and chamfers", opCut: "Part-off", opTools: "Tool changes and approaches", opLoad: "Bar feed / loading", ops: "Estimated operations", srcCam: "operations from solid", rateNote: "The hourly cost is the one in Shop › Machines › Hourly costs: change it here and it changes there too.", rateL: "Hourly cost (€/h)", mach: "Machine (hourly cost)", auto: "automatic estimate", adv: "Machining parameters", advNote: "Values used to estimate times from the solid. Set them the way you work on your machines: they are saved for each material.", pV: "Roughing (cm³/min)", pA: "Finishing (cm²/min)", pLu: "Load/unload per part (min)", pLuF: "Load/unload per setup (min)", pCam: "CAM/programming (min)", pSet: "Setup (min)", pSetF: "Setup per fixture (min)", advReset: "Back to starting values", 
       btn: '⬆ Quote from files', title: 'Quote from files',
       lead: 'Upload drawings and programs together: STEP, STL or IGES for turning and milling, DXF for the laser, ISO programs for real times, PDF drawings for material and description. For each part I work out stock, times and price: you check and create the quote.',
       pick: 'Choose files', drop: 'or drop them here', reading: 'Reading ', of: ' of ',
@@ -4206,7 +4206,7 @@ ${P}
       mats: { acc: 'Carbon steel (C45, S355)', leg: 'Alloy steel (42CrMo4)', inox: 'Stainless (304/316)', all: 'Aluminium', ott: 'Brass', ghisa: 'Cast iron', ti: 'Titanium', pl: 'Plastic (POM, PA)' }
     },
     de: {
-      opUdrill: "Bohren mit Wendeplatten", opTap: "Gewindebohren", ph2: "2. Aufspannung Fräsen", opReclamp: "Teil umspannen", opThread: "Gewindedrehen", thInt: "innen", opLoadM: "Manuelles Laden auf Anschlag", loadL: "Beladen Drehmaschine", loadBar: "von der Stange (Stangenlader, Abstechen)", loadMan: "Rohlinge von Hand, auf Anschlag", pLm: "Manuelles Laden auf Anschlag (min)", rowMat: "Werkstoff des Teils", matGen: "wie oben", finW: "Oberfläche ", pdfNoDims: "keine Maße im PDF gefunden: lade auch das STEP mit gleichem Namen", cVr: "Vc Schruppen (m/min)", cFr: "Vorschub Schruppen (mm/U)", cAp: "Zustellung (mm)", cVf: "Vc Schlichten (m/min)", cFf: "Vorschub Schlichten (mm/U)", cVd: "Vc Bohren (m/min)", cFd: "Vorschub Bohren (mm/U)", cRpm: "Max. Spindeldrehzahl", cTc: "Werkzeugwechsel + Anfahren (min)", opFace: "Plandrehen", opRough: "Außen schruppen", opFin: "Kontur schlichten", opGroove: "Einstiche", opCenter: "Zentrieren", opDrill: "Bohren", opBore: "Innen ausdrehen", opInFin: "Innen schlichten und Fasen", opCut: "Abstechen", opTools: "Werkzeugwechsel und Anfahren", opLoad: "Stangenvorschub / Laden", ops: "Geschätzte Bearbeitungen", srcCam: "Bearbeitungen aus dem Modell", rateNote: "Der Stundensatz ist der aus Werkstatt › Maschinen › Stundensätze: änderst du ihn hier, ändert er sich auch dort.", rateL: "Stundensatz (€/h)", mach: "Maschine (Stundensatz)", auto: "automatische Schätzung", adv: "Bearbeitungsparameter", advNote: "Werte zur Zeitschätzung aus dem Modell. Stelle sie so ein, wie du auf deinen Maschinen arbeitest: sie werden je Werkstoff gespeichert.", pV: "Schruppen (cm³/min)", pA: "Schlichten (cm²/min)", pLu: "Be-/Entladen pro Teil (min)", pLuF: "Be-/Entladen pro Aufspannung (min)", pCam: "CAM/Programm (min)", pSet: "Rüsten (min)", pSetF: "Rüsten pro Aufspannung (min)", advReset: "Startwerte wiederherstellen", 
+      flatBar: "Flachstahl ", opPocketF: "Restmaterial Ecken", sheetBlank: "Blech s. ", op3d: "3D-Flächen", setupN: ". Aufspannung", opFaceM: "Planfräsen", opContour: "Außenkontur", opPocket: "Absätze und Taschen", opHoleM: "Gefrästes Loch", opChamf: "Fasen", opLoadF: "Laden und Spannen", opUdrill: "Bohren mit Wendeplatten", opTap: "Gewindebohren", ph2: "2. Aufspannung Fräsen", opReclamp: "Teil umspannen", opThread: "Gewindedrehen", thInt: "innen", opLoadM: "Manuelles Laden auf Anschlag", loadL: "Beladen Drehmaschine", loadBar: "von der Stange (Stangenlader, Abstechen)", loadMan: "Rohlinge von Hand, auf Anschlag", pLm: "Manuelles Laden auf Anschlag (min)", rowMat: "Werkstoff des Teils", matGen: "wie oben", finW: "Oberfläche ", pdfNoDims: "keine Maße im PDF gefunden: lade auch das STEP mit gleichem Namen", cVr: "Vc Schruppen (m/min)", cFr: "Vorschub Schruppen (mm/U)", cAp: "Zustellung (mm)", cVf: "Vc Schlichten (m/min)", cFf: "Vorschub Schlichten (mm/U)", cVd: "Vc Bohren (m/min)", cFd: "Vorschub Bohren (mm/U)", cRpm: "Max. Spindeldrehzahl", cTc: "Werkzeugwechsel + Anfahren (min)", opFace: "Plandrehen", opRough: "Außen schruppen", opFin: "Kontur schlichten", opGroove: "Einstiche", opCenter: "Zentrieren", opDrill: "Bohren", opBore: "Innen ausdrehen", opInFin: "Innen schlichten und Fasen", opCut: "Abstechen", opTools: "Werkzeugwechsel und Anfahren", opLoad: "Stangenvorschub / Laden", ops: "Geschätzte Bearbeitungen", srcCam: "Bearbeitungen aus dem Modell", rateNote: "Der Stundensatz ist der aus Werkstatt › Maschinen › Stundensätze: änderst du ihn hier, ändert er sich auch dort.", rateL: "Stundensatz (€/h)", mach: "Maschine (Stundensatz)", auto: "automatische Schätzung", adv: "Bearbeitungsparameter", advNote: "Werte zur Zeitschätzung aus dem Modell. Stelle sie so ein, wie du auf deinen Maschinen arbeitest: sie werden je Werkstoff gespeichert.", pV: "Schruppen (cm³/min)", pA: "Schlichten (cm²/min)", pLu: "Be-/Entladen pro Teil (min)", pLuF: "Be-/Entladen pro Aufspannung (min)", pCam: "CAM/Programm (min)", pSet: "Rüsten (min)", pSetF: "Rüsten pro Aufspannung (min)", advReset: "Startwerte wiederherstellen", 
       btn: '⬆ Angebot aus Dateien', title: 'Angebot aus Dateien',
       lead: 'Lade Zeichnungen und Programme zusammen hoch: STEP, STL oder IGES für Drehen und Fräsen, DXF für den Laser, ISO-Programme für echte Zeiten, PDF-Zeichnungen für Werkstoff und Benennung. Für jedes Teil berechne ich Rohteil, Zeiten und Preis: du prüfst und erstellst das Angebot.',
       pick: 'Dateien wählen', drop: 'oder hierher ziehen', reading: 'Lese ', of: ' von ',
@@ -4230,7 +4230,7 @@ ${P}
       mats: { acc: 'Baustahl (C45, S355)', leg: 'Legierter Stahl (42CrMo4)', inox: 'Edelstahl (1.4301/1.4404)', all: 'Aluminium', ott: 'Messing', ghisa: 'Guss', ti: 'Titan', pl: 'Kunststoff (POM, PA)' }
     },
     fr: {
-      opUdrill: "Perçage à plaquettes", opTap: "Taraudage", ph2: "2e phase fraisage", opReclamp: "Reprise de la pièce", opThread: "Filetage", thInt: "intérieur", opLoadM: "Chargement manuel en butée", loadL: "Chargement du tour", loadBar: "depuis la barre (ravitailleur, tronçonnage)", loadMan: "lopins à la main, en butée", pLm: "Chargement manuel en butée (min)", rowMat: "Matière de la pièce", matGen: "comme au-dessus", finW: "finition ", pdfNoDims: "pas de cotes trouvées dans le PDF : charge aussi le STEP du même nom", cVr: "Vc ébauche (m/min)", cFr: "Avance ébauche (mm/tr)", cAp: "Passe (mm)", cVf: "Vc finition (m/min)", cFf: "Avance finition (mm/tr)", cVd: "Vc perçage (m/min)", cFd: "Avance perçage (mm/tr)", cRpm: "Vitesse broche max (tr/min)", cTc: "Changement d’outil + approche (min)", opFace: "Dressage", opRough: "Ébauche extérieure", opFin: "Finition du profil", opGroove: "Gorges", opCenter: "Centrage", opDrill: "Perçage", opBore: "Alésage intérieur", opInFin: "Finition intérieure et chanfreins", opCut: "Tronçonnage", opTools: "Changements d’outil et approches", opLoad: "Avance barre / chargement", ops: "Usinages estimés", srcCam: "usinages depuis le solide", rateNote: "Le coût horaire est celui d’Atelier › Machines › Coûts horaires : si tu le changes ici, il change aussi là-bas.", rateL: "Coût horaire (€/h)", mach: "Machine (coût horaire)", auto: "estimation automatique", adv: "Paramètres d’usinage", advNote: "Valeurs utilisées pour estimer les temps depuis le solide. Règle-les comme tu travailles sur tes machines : elles sont gardées pour chaque matière.", pV: "Ébauche (cm³/min)", pA: "Finition (cm²/min)", pLu: "Chargement/déchargement par pièce (min)", pLuF: "Chargement/déchargement par montage (min)", pCam: "CAM/programme (min)", pSet: "Réglage (min)", pSetF: "Réglage par montage (min)", advReset: "Revenir aux valeurs de départ", 
+      flatBar: "plat ", opPocketF: "Reprise des angles", sheetBlank: "tôle ép. ", op3d: "Surfaces 3D", setupN: "e montage", opFaceM: "Surfaçage", opContour: "Contour extérieur", opPocket: "Épaulements et poches", opHoleM: "Trou fraisé", opChamf: "Chanfreins", opLoadF: "Chargement et bridage", opUdrill: "Perçage à plaquettes", opTap: "Taraudage", ph2: "2e phase fraisage", opReclamp: "Reprise de la pièce", opThread: "Filetage", thInt: "intérieur", opLoadM: "Chargement manuel en butée", loadL: "Chargement du tour", loadBar: "depuis la barre (ravitailleur, tronçonnage)", loadMan: "lopins à la main, en butée", pLm: "Chargement manuel en butée (min)", rowMat: "Matière de la pièce", matGen: "comme au-dessus", finW: "finition ", pdfNoDims: "pas de cotes trouvées dans le PDF : charge aussi le STEP du même nom", cVr: "Vc ébauche (m/min)", cFr: "Avance ébauche (mm/tr)", cAp: "Passe (mm)", cVf: "Vc finition (m/min)", cFf: "Avance finition (mm/tr)", cVd: "Vc perçage (m/min)", cFd: "Avance perçage (mm/tr)", cRpm: "Vitesse broche max (tr/min)", cTc: "Changement d’outil + approche (min)", opFace: "Dressage", opRough: "Ébauche extérieure", opFin: "Finition du profil", opGroove: "Gorges", opCenter: "Centrage", opDrill: "Perçage", opBore: "Alésage intérieur", opInFin: "Finition intérieure et chanfreins", opCut: "Tronçonnage", opTools: "Changements d’outil et approches", opLoad: "Avance barre / chargement", ops: "Usinages estimés", srcCam: "usinages depuis le solide", rateNote: "Le coût horaire est celui d’Atelier › Machines › Coûts horaires : si tu le changes ici, il change aussi là-bas.", rateL: "Coût horaire (€/h)", mach: "Machine (coût horaire)", auto: "estimation automatique", adv: "Paramètres d’usinage", advNote: "Valeurs utilisées pour estimer les temps depuis le solide. Règle-les comme tu travailles sur tes machines : elles sont gardées pour chaque matière.", pV: "Ébauche (cm³/min)", pA: "Finition (cm²/min)", pLu: "Chargement/déchargement par pièce (min)", pLuF: "Chargement/déchargement par montage (min)", pCam: "CAM/programme (min)", pSet: "Réglage (min)", pSetF: "Réglage par montage (min)", advReset: "Revenir aux valeurs de départ", 
       btn: '⬆ Devis depuis des fichiers', title: 'Devis depuis des fichiers',
       lead: 'Charge plans et programmes ensemble : STEP, STL ou IGES pour le tournage et le fraisage, DXF pour le laser, programmes ISO pour les vrais temps, plans PDF pour la matière et la désignation. Pour chaque pièce je calcule brut, temps et prix : tu vérifies et tu crées le devis.',
       pick: 'Choisir les fichiers', drop: 'ou glisse-les ici', reading: 'Lecture ', of: ' sur ',
@@ -4254,7 +4254,7 @@ ${P}
       mats: { acc: 'Acier au carbone (C45, S355)', leg: 'Acier allié (42CrMo4)', inox: 'Inox (304/316)', all: 'Aluminium', ott: 'Laiton', ghisa: 'Fonte', ti: 'Titane', pl: 'Plastique (POM, PA)' }
     },
     es: {
-      opUdrill: "Taladrado con plaquitas", opTap: "Roscado con macho", ph2: "2ª fase fresado", opReclamp: "Recolocar la pieza", opThread: "Roscado", thInt: "interior", opLoadM: "Carga manual a tope", loadL: "Carga del torno", loadBar: "desde barra (alimentador, tronzado)", loadMan: "tochos a mano, a tope", pLm: "Carga manual a tope (min)", rowMat: "Material de la pieza", matGen: "como arriba", finW: "acabado ", pdfNoDims: "no encuentro medidas en el PDF: carga también el STEP con el mismo nombre", cVr: "Vc desbaste (m/min)", cFr: "Avance desbaste (mm/rev)", cAp: "Pasada (mm)", cVf: "Vc acabado (m/min)", cFf: "Avance acabado (mm/rev)", cVd: "Vc taladrado (m/min)", cFd: "Avance taladrado (mm/rev)", cRpm: "Rpm máx. del husillo", cTc: "Cambio de herramienta + aproximación (min)", opFace: "Refrentado", opRough: "Desbaste exterior", opFin: "Acabado del perfil", opGroove: "Ranuras", opCenter: "Centrado", opDrill: "Taladrado", opBore: "Mandrinado interior", opInFin: "Acabado interior y chaflanes", opCut: "Tronzado", opTools: "Cambios de herramienta y aproximaciones", opLoad: "Avance de barra / carga", ops: "Operaciones estimadas", srcCam: "operaciones desde el sólido", rateNote: "El coste horario es el de Taller › Máquinas › Costes horarios: si lo cambias aquí, cambia también allí.", rateL: "Coste horario (€/h)", mach: "Máquina (coste horario)", auto: "estimación automática", adv: "Parámetros de mecanizado", advNote: "Valores usados para estimar los tiempos desde el sólido. Ponlos como trabajas en tus máquinas: se guardan para cada material.", pV: "Desbaste (cm³/min)", pA: "Acabado (cm²/min)", pLu: "Carga/descarga por pieza (min)", pLuF: "Carga/descarga por amarre (min)", pCam: "CAM/programa (min)", pSet: "Preparación (min)", pSetF: "Preparación por amarre (min)", advReset: "Volver a los valores iniciales", 
+      flatBar: "pletina ", opPocketF: "Repaso de esquinas", sheetBlank: "chapa esp. ", op3d: "Superficies 3D", setupN: ".ª sujeción", opFaceM: "Planeado", opContour: "Contorno exterior", opPocket: "Escalones y cajeras", opHoleM: "Agujero fresado", opChamf: "Chaflanes", opLoadF: "Carga y amarre", opUdrill: "Taladrado con plaquitas", opTap: "Roscado con macho", ph2: "2ª fase fresado", opReclamp: "Recolocar la pieza", opThread: "Roscado", thInt: "interior", opLoadM: "Carga manual a tope", loadL: "Carga del torno", loadBar: "desde barra (alimentador, tronzado)", loadMan: "tochos a mano, a tope", pLm: "Carga manual a tope (min)", rowMat: "Material de la pieza", matGen: "como arriba", finW: "acabado ", pdfNoDims: "no encuentro medidas en el PDF: carga también el STEP con el mismo nombre", cVr: "Vc desbaste (m/min)", cFr: "Avance desbaste (mm/rev)", cAp: "Pasada (mm)", cVf: "Vc acabado (m/min)", cFf: "Avance acabado (mm/rev)", cVd: "Vc taladrado (m/min)", cFd: "Avance taladrado (mm/rev)", cRpm: "Rpm máx. del husillo", cTc: "Cambio de herramienta + aproximación (min)", opFace: "Refrentado", opRough: "Desbaste exterior", opFin: "Acabado del perfil", opGroove: "Ranuras", opCenter: "Centrado", opDrill: "Taladrado", opBore: "Mandrinado interior", opInFin: "Acabado interior y chaflanes", opCut: "Tronzado", opTools: "Cambios de herramienta y aproximaciones", opLoad: "Avance de barra / carga", ops: "Operaciones estimadas", srcCam: "operaciones desde el sólido", rateNote: "El coste horario es el de Taller › Máquinas › Costes horarios: si lo cambias aquí, cambia también allí.", rateL: "Coste horario (€/h)", mach: "Máquina (coste horario)", auto: "estimación automática", adv: "Parámetros de mecanizado", advNote: "Valores usados para estimar los tiempos desde el sólido. Ponlos como trabajas en tus máquinas: se guardan para cada material.", pV: "Desbaste (cm³/min)", pA: "Acabado (cm²/min)", pLu: "Carga/descarga por pieza (min)", pLuF: "Carga/descarga por amarre (min)", pCam: "CAM/programa (min)", pSet: "Preparación (min)", pSetF: "Preparación por amarre (min)", advReset: "Volver a los valores iniciales", 
       btn: '⬆ Presupuesto desde archivos', title: 'Presupuesto desde archivos',
       lead: 'Carga planos y programas a la vez: STEP, STL o IGES para torno y fresadora, DXF para el láser, programas ISO para los tiempos reales, planos PDF para material y descripción. Para cada pieza calculo bruto, tiempos y precio: tú lo revisas y creas el presupuesto.',
       pick: 'Elegir archivos', drop: 'o arrástralos aquí', reading: 'Leyendo ', of: ' de ',
@@ -4360,6 +4360,8 @@ ${P}
       var vs = Math.PI / 4 * bar * bar * L;
       return { txt: t('bar') + f(bar) + ' × ' + f(L) + ' mm', V: vs, kg: vs * m.rho / 1e6, bar: bar };
     }
+    if (it.pd && it.pd.flat && !g.rot) { var dsf = g.dim.slice().sort(function (a, b) { return b - a; }), fw = Math.max(it.pd.flat[0], dsf[1]), ft = Math.max(it.pd.flat[1], dsf[2]), vfl = (dsf[0] + 3) * fw * ft; return { txt: t('flatBar') + f(fw, 0) + ' × ' + f(ft, 0) + ' · ' + f(dsf[0] + 3, 0) + ' mm', V: vfl, kg: vfl * m.rho / 1e6, fw: fw, ft: ft }; }
+    if (it.pd && it.pd.sheet) { var ds = g.dim.slice().sort(function (a, b) { return b - a; }), vsh = (ds[0] + 4) * (ds[1] + 4) * ds[2]; return { txt: t('sheetBlank') + f(ds[2], 1) + ' · ' + f(ds[0] + 4, 0) + ' × ' + f(ds[1] + 4, 0) + ' mm', V: vsh, kg: vsh * m.rho / 1e6 }; }
     var d = g.dim.map(function (x) { return Math.ceil(x + 3); }).sort(function (a, b) { return b - a; }), vb = d[0] * d[1] * d[2];
     return { txt: t('block') + d.join(' × ') + ' mm', V: vb, kg: vb * m.rho / 1e6 };
   }
@@ -4382,6 +4384,8 @@ ${P}
       var tt = vr / par('tn', 'v') + area * 0.8 / par('tn', 'a') + par('tn', 'lu');
       return { t: tt * (num(P.kT) || 1), setups: 1, fix: fixFor('tn', 1) };
     }
+    if (g.hm) { var cmm = camMill(it); if (cmm) { it.ops = cmm.ops; return { t: cmm.t * (num(P.kF) || 1), setups: cmm.setups, fix: fixFor('fr', cmm.setups) }; } }
+    it.ops = null;
     var su = Math.min(6, g.sides), tf = vr / par('fr', 'v') + area * 0.7 / par('fr', 'a') + par('fr', 'lu') * su;
     return { t: tf * (num(P.kF) || 1), setups: su, fix: fixFor('fr', su) };
   }
@@ -4413,14 +4417,14 @@ ${P}
   }
   // dati di taglio di partenza per materiale: Vc m/min, f mm/giro, ap mm
   var CUT = {
-    acc: { vr: 220, fr: 0.30, ap: 2.5, vf: 260, ff: 0.12, vd: 80, fd: 0.15 },
-    leg: { vr: 180, fr: 0.25, ap: 2.0, vf: 220, ff: 0.10, vd: 65, fd: 0.12 },
-    inox: { vr: 150, fr: 0.22, ap: 1.5, vf: 180, ff: 0.09, vd: 45, fd: 0.07 },
-    all: { vr: 500, fr: 0.35, ap: 3.0, vf: 600, ff: 0.15, vd: 200, fd: 0.20 },
-    ott: { vr: 300, fr: 0.30, ap: 2.5, vf: 350, ff: 0.12, vd: 120, fd: 0.15 },
-    ghisa: { vr: 200, fr: 0.30, ap: 2.5, vf: 250, ff: 0.15, vd: 80, fd: 0.20 },
-    ti: { vr: 60, fr: 0.15, ap: 1.5, vf: 80, ff: 0.08, vd: 25, fd: 0.06 },
-    pl: { vr: 300, fr: 0.30, ap: 3.0, vf: 350, ff: 0.15, vd: 150, fd: 0.20 }
+    acc: { vr: 220, fr: 0.30, ap: 2.5, vf: 260, ff: 0.12, vd: 80, fd: 0.15, mvc: 120, mfz: 0.06, fvc: 200, ffz: 0.15 },
+    leg: { vr: 180, fr: 0.25, ap: 2.0, vf: 220, ff: 0.10, vd: 65, fd: 0.12, mvc: 100, mfz: 0.05, fvc: 170, ffz: 0.12 },
+    inox: { vr: 150, fr: 0.22, ap: 1.5, vf: 180, ff: 0.09, vd: 45, fd: 0.07, mvc: 70, mfz: 0.04, fvc: 150, ffz: 0.12 },
+    all: { vr: 500, fr: 0.35, ap: 3.0, vf: 600, ff: 0.15, vd: 200, fd: 0.20, mvc: 400, mfz: 0.08, fvc: 600, ffz: 0.15 },
+    ott: { vr: 300, fr: 0.30, ap: 2.5, vf: 350, ff: 0.12, vd: 120, fd: 0.15, mvc: 200, mfz: 0.06, fvc: 300, ffz: 0.12 },
+    ghisa: { vr: 200, fr: 0.30, ap: 2.5, vf: 250, ff: 0.15, vd: 80, fd: 0.20, mvc: 120, mfz: 0.06, fvc: 180, ffz: 0.15 },
+    ti: { vr: 60, fr: 0.15, ap: 1.5, vf: 80, ff: 0.08, vd: 25, fd: 0.06, mvc: 45, mfz: 0.03, fvc: 60, ffz: 0.08 },
+    pl: { vr: 300, fr: 0.30, ap: 3.0, vf: 350, ff: 0.15, vd: 150, fd: 0.20, mvc: 300, mfz: 0.08, fvc: 400, ffz: 0.15 }
   };
   function cut(key) { var m = mat(), ov = (P.cut && P.cut[m.k]) || {}; return ov[key] > 0 ? +ov[key] : CUT[m.k][key]; }
   function nmax() { var v = num(P.rpm); if (v > 0) return v; try { var mm = machFor(true), x = num(mm.maxRpm || mm.rpm || I().r.offRpm); return x > 0 ? x : 3500; } catch (e) { return 3500; } }
@@ -4502,6 +4506,108 @@ ${P}
     }
     var tot = ops.reduce(function (s, o) { return s + o.t; }, 0);
     return { t: tot, ops: ops, ph2: ph2 };
+  }
+
+  /* ---------- fresa: mappa delle altezze (2,5D) dal solido ---------- */
+  // asse Z = misura più piccola; per ogni cella: quota alta e bassa del pezzo (vuota = fuori o foro passante)
+  function hmap(tr, g) {
+    var d = g.dim, a = d[0] <= d[1] && d[0] <= d[2] ? 0 : d[1] <= d[2] ? 1 : 2, u = (a + 1) % 3, v = (a + 2) % 3, bb = g.bb;
+    var Lu = d[u], Lv = d[v], H = d[a], h = Math.max(0.2, Math.sqrt(Lu * Lv / 250000)), nu = Math.max(2, Math.ceil(Lu / h)), nv = Math.max(2, Math.ceil(Lv / h));
+    var top = new Float32Array(nu * nv).fill(-1e9), bot = new Float32Array(nu * nv).fill(1e9), i, x, y;
+    for (i = 0; i < tr.length; i += 9) {
+      var ax = tr[i + u] - bb[u], ay = tr[i + v] - bb[v], az = tr[i + a] - bb[a], bx = tr[i + 3 + u] - bb[u], by = tr[i + 3 + v] - bb[v], bz = tr[i + 3 + a] - bb[a], cx = tr[i + 6 + u] - bb[u], cy = tr[i + 6 + v] - bb[v], cz = tr[i + 6 + a] - bb[a];
+      var den = (by - cy) * (ax - cx) + (cx - bx) * (ay - cy); if (Math.abs(den) < 1e-9) continue;
+      var x0 = Math.max(0, Math.floor(Math.min(ax, bx, cx) / h)), x1 = Math.min(nu - 1, Math.ceil(Math.max(ax, bx, cx) / h)), y0 = Math.max(0, Math.floor(Math.min(ay, by, cy) / h)), y1 = Math.min(nv - 1, Math.ceil(Math.max(ay, by, cy) / h));
+      for (x = x0; x <= x1; x++) for (y = y0; y <= y1; y++) {
+        var px = (x + 0.5) * h, py = (y + 0.5) * h, l1 = ((by - cy) * (px - cx) + (cx - bx) * (py - cy)) / den, l2 = ((cy - ay) * (px - cx) + (ax - cx) * (py - cy)) / den, l3 = 1 - l1 - l2;
+        if (l1 < -1e-6 || l2 < -1e-6 || l3 < -1e-6) continue;
+        var z = l1 * az + l2 * bz + l3 * cz, k = x * nv + y; if (z > top[k]) top[k] = z; if (z < bot[k]) bot[k] = z;
+      }
+    }
+    // superfici 3D (curve in due direzioni: raggi sferici, tori) e facce piane interne per direzione (servono piazzamenti)
+    var a3 = 0, inner = [0, 0, 0, 0, 0, 0];
+    for (i = 0; i < tr.length; i += 9) {
+      var e1 = [tr[i + 3] - tr[i], tr[i + 4] - tr[i + 1], tr[i + 5] - tr[i + 2]], e2 = [tr[i + 6] - tr[i], tr[i + 7] - tr[i + 1], tr[i + 8] - tr[i + 2]];
+      var nn = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]], ll = Math.hypot(nn[0], nn[1], nn[2]); if (!ll) continue;
+      var ar_ = ll / 2; nn = nn.map(function (z) { return z / ll; });
+      if (Math.min(Math.abs(nn[0]), Math.abs(nn[1]), Math.abs(nn[2])) > 0.08 || (Math.abs(nn[a]) > 0.08 && Math.abs(nn[a]) < 0.97 && Math.abs(Math.abs(nn[a]) - 0.7071) > 0.03)) { a3 += ar_; continue; }
+      for (var ax = 0; ax < 3; ax++) if (Math.abs(nn[ax]) > 0.99) {
+        var cc = (tr[i + ax] + tr[i + 3 + ax] + tr[i + 6 + ax]) / 3; if (cc - bb[ax] > 0.5 && bb[ax + 3] - cc > 0.5) inner[ax * 2 + (nn[ax] > 0 ? 0 : 1)] += ar_;
+      }
+    }
+    var dirs = inner.map(function (v2, j) { return v2 > 20 ? j : -1; }).filter(function (j) { return j >= 0; });
+    // fuori = vuoto raggiungibile dal bordo; il resto del vuoto sono fori passanti
+    var N = nu * nv, st = new Int8Array(N), q = [], k2; // 0 vuoto ignoto, 1 pezzo, 2 fuori, 3 foro
+    for (k2 = 0; k2 < N; k2++) if (top[k2] > -1e8) st[k2] = 1;
+    function push(k) { if (st[k] === 0) { st[k] = 2; q.push(k); } }
+    for (x = 0; x < nu; x++) { push(x * nv); push(x * nv + nv - 1); } for (y = 0; y < nv; y++) { push(y); push((nu - 1) * nv + y); }
+    while (q.length) { var c = q.pop(), cx_ = Math.floor(c / nv), cy_ = c % nv; if (cx_ > 0) push(c - nv); if (cx_ < nu - 1) push(c + nv); if (cy_ > 0) push(c - 1); if (cy_ < nv - 1) push(c + 1); }
+    var holes = [];
+    for (k2 = 0; k2 < N; k2++) if (st[k2] === 0) {
+      var n = 0, qq = [k2]; st[k2] = 3;
+      while (qq.length) { var c2 = qq.pop(), x2 = Math.floor(c2 / nv), y2 = c2 % nv; n++; [x2 > 0 ? c2 - nv : -1, x2 < nu - 1 ? c2 + nv : -1, y2 > 0 ? c2 - 1 : -1, y2 < nv - 1 ? c2 + 1 : -1].forEach(function (z) { if (z >= 0 && st[z] === 0) { st[z] = 3; qq.push(z); } }); }
+      var A = n * h * h; if (A > 0.5) holes.push({ d: 2 * Math.sqrt(A / Math.PI), A: A });
+    }
+    // volumi da togliere sopra e sotto, area, perimetro esterno, spigoli dei gradini
+    var vT = 0, vB = 0, area = 0, per = 0, eT = 0, eB = 0, dT = 0, dB = 0;
+    for (x = 0; x < nu; x++) for (y = 0; y < nv; y++) {
+      k2 = x * nv + y; if (st[k2] !== 1) continue; area += h * h;
+      var t1 = H - top[k2], b1 = bot[k2]; if (t1 > 0.3) { vT += t1 * h * h; dT = Math.max(dT, t1); } if (b1 > 0.3) { vB += b1 * h * h; dB = Math.max(dB, b1); }
+      [[x + 1, y], [x, y + 1]].forEach(function (nb) {
+        var ok = nb[0] < nu && nb[1] < nv, k3 = ok ? nb[0] * nv + nb[1] : -1;
+        if (!ok || st[k3] === 2) { per += h; return; }
+        if (st[k3] !== 1) return;
+        if (Math.abs(top[k2] - top[k3]) > 0.5) eT += h; if (Math.abs(bot[k2] - bot[k3]) > 0.5) eB += h;
+      });
+      if (x === 0 || y === 0 || st[k2 - nv] === 2 || st[k2 - 1] === 2) per += h;
+    }
+    per *= 0.92; // la scala a gradini allunga raggi e diagonali
+    return { a3: a3, dirs: dirs, inner: inner, ax: a, L: Math.max(Lu, Lv), W: Math.min(Lu, Lv), H: H, area: area, per: per, holes: holes, vT: vT, vB: vB, dT: dT, dB: dB, eT: eT * 0.92, eB: eB * 0.92 };
+  }
+  var NMAXF = 10000;
+  function rpmF(D, vc) { return Math.min(NMAXF, 1000 * vc / (Math.PI * D)); }
+  function vfM(D) { return rpmF(D, cut('mvc')) * 4 * cut('mfz') * Math.sqrt(D / 10); }
+  function camMill(it) {
+    var g = it.geo, m = g.hm; if (!m) return null;
+    var sheet = !!(it.pd && it.pd.sheet), ops = [], tc = par('fr', 'tc'), al = sheet ? 0 : 1.5, alZ = al, vd = cut('vd'), fd = cut('fd');
+    var stk = stockFor(it); if (stk.ft) { al = Math.max(0, (stk.fw - m.W) / 2); alZ = Math.max(0, (stk.ft - m.H) / 2); }
+    function op(pre, name, tm) { if (tm > 0.001) ops.push({ n: pre + name, t: tm }); return tm; }
+    var Df = m.W + 2 * al > 45 ? 63 : 50, vff = rpmF(Df, cut('fvc')) * 5 * cut('ffz'), vf10 = vfM(10), vf8 = vfM(8);
+    var su = m.vB > 500 || alZ > 0 ? 2 : 1, tot = 0, ths = (it.pd && it.pd.th) || [];
+    for (var s = 0; s < su; s++) {
+      var pre = (su > 1 ? (s + 1) + t('setupN') + ' · ' : ''), tools = 0, ex = 0.1; // ex: avvicinamenti e rapidi per operazione
+      // spianatura del sovrametallo
+      var passW = Math.ceil((m.W + 2 * al) / (0.75 * Df)); tot += op(pre, t('opFaceM') + ' Ø' + Df, passW * (m.L + 2 * al + Df) * Math.max(1, Math.ceil(alZ / 1)) / vff + ex); tools++;
+      // contornatura esterna (sgrossatura + finitura), solo nel primo piazzamento
+      if (s === 0 && !sheet && al > 0.05) { var lev = Math.ceil(m.H / 25); tot += op(pre, t('opContour'), m.per * lev * (1 / vf10 + 1 / (vf10 * 1.3)) + ex * 2); tools++; }
+      // gradini e tasche dal lato lavorato
+      var V = s === 0 ? m.vT : m.vB, Dp = 6;
+      if (V > 50) {
+        var mr = function (D) { return 0.3 * D * 0.5 * D * vfM(D); }; /* svuotamento a passate leggere, come fa il CAM sull'inox */
+        if (V > 20000) { tot += op(pre, t('opPocket') + ' Ø20 (' + f(V * 0.85 / 1000, 1) + ' cm³)', V * 0.85 / mr(20) * 1.15 + ex); tot += op(pre, t('opPocketF') + ' Ø' + Dp + ' (' + f(V * 0.15 / 1000, 1) + ' cm³)', V * 0.15 / mr(Dp) * 1.15 + ex); tools += 2; }
+        else { tot += op(pre, t('opPocket') + ' (' + f(V / 1000, 1) + ' cm³)', V / mr(Dp) * 1.15 + ex); tools++; }
+      }
+      // fori passanti (nel primo piazzamento)
+      if (s === 0 && m.holes.length) {
+        var sizes = {};
+        m.holes.forEach(function (ho) {
+          var d = ho.d, Dd = d <= 13 ? d : Math.min(12, Math.max(6, Math.round(d * 0.55 * 2) / 2)), drill = (m.H + 3) / (fd * Math.min(NMAXF, rpmF(Dd, vd))) * (m.H > 3 * Dd ? 1.35 : 1);
+          sizes['d' + Dd] = 1; tot += op(pre, t('opDrill') + ' Ø' + f(Dd, 1), drill + ex);
+          var th = ths.filter(function (q) { return Math.abs(q.D - q.p - d) < 0.6; })[0];
+          if (th) { sizes['t' + th.n] = 1; tot += op(pre, t('opTap') + ' ' + th.n, 2 * (m.H + 2) / (th.p * rpmF(th.D, 8)) + ex); }
+          if (d > 13) { var Dm = Math.min(10, Math.floor((Dd + d) / 2 / 2) * 2 || 6), vol = Math.PI / 4 * (d * d - Dd * Dd) * m.H; sizes['m' + Dm] = 1; tot += op(pre, t('opHoleM') + ' Ø' + f(d, 1), vol / (0.3 * Dm * Dm * vfM(Dm)) + Math.PI * d * Math.ceil(m.H / (2 * Dm)) / vfM(Dm) + ex); }
+        });
+        tools += Object.keys(sizes).length;
+      }
+      // superfici 3D (raggi, sfere, cilindri coricati): finitura a passate con fresa torica
+      if (s === 0 && m.a3 > 100) { tot += op(pre, t('op3d') + ' (' + f(m.a3 / 100, 1) + ' cm²)', m.a3 / (1.0 * vf10) + ex * 2); tools++; }
+      // smussi: bordo esterno, fori, gradini del lato
+      var hp = m.holes.reduce(function (a2, ho) { return a2 + Math.PI * ho.d; }, 0), el = m.per + hp + (s === 0 ? m.eT : m.eB);
+      tot += op(pre, t('opChamf'), el / (vf10 * 1.6) + ex + 0.03 * m.holes.length); tools++;
+      tot += op(pre, t('opTools') + ' (' + tools + ')', tools * tc);
+      tot += op(pre, t('opLoadF'), par('fr', 'lu'));
+    }
+    return { t: tot, ops: ops, setups: su };
   }
   function refresh(it) { return withIt(it, function () { refresh_(it); }); }
   function refresh_(it) {
@@ -4587,6 +4693,11 @@ ${P}
     // barra indicata nel cartiglio (es. "D.35 TONDO ...", "Ø35 barra")
     var bm = /(?:\bD\.?\s*|[Ø⌀∅]\s*|DIAM\.?\s*)(\d{1,3}(?:[.,]\d)?)\b/i.exec(r.mp || '') || /(?:TONDO|BARRA|ROUND|BAR)\D{0,12}[Ø⌀∅D]\.?\s*(\d{1,3})/i.exec(all);
     r.bar = bm ? num(bm[1]) : 0;
+    // grezzo da lamiera (sagoma tagliata al laser): spessore già finito, niente contornatura
+    var sh = /\b(LAM|LAMIERA|SHEET|PLATE|BLECH|T[ÔO]LE|CHAPA)\b|\d{3,4}\s*[xX×]\s*\d{3,4}\s*[xX×]\s*\d/i;
+    var fl = /(PIATT[OI]|FLAT|FLACH|PLAT\b|PLETINA)/i.test(r.mp || '') && /(\d{1,3}(?:[.,]\d)?)\s*[xX×]\s*(\d{1,3}(?:[.,]\d)?)(?!\s*[xX×])/.exec(r.mp); if (fl) fl = [0, 0, fl[1], fl[2]];
+    if (fl) r.flat = [num(fl[2]), num(fl[3])].sort(function (a, b) { return b - a; });
+    r.sheet = !fl && (sh.test(r.mp || '') || /\bLAM\s+(AISI|INOX|S\d|AL)/i.test(all));
     // filetti: M30x1, M8, 1/2" G ...
     r.th = []; (all.match(/\bM\s?\d{1,3}(?:[.,]\d)?(?:\s*[xX×]\s*\d(?:[.,]\d{1,2})?)?\b/g) || []).forEach(function (z) {
       var m = /M\s?(\d{1,3}(?:[.,]\d)?)(?:\s*[xX×]\s*(\d(?:[.,]\d{1,2})?))?/.exec(z), D = num(m[1]); if (!(D >= 3 && D <= 200)) return;
@@ -4619,7 +4730,7 @@ ${P}
     try {
       if (/^(step|stp|stl|igs|iges)$/.test(ext)) {
         if (file.size > 80 * 1024 * 1024) throw new Error('big');
-        var tr = await I().ui(file); it.geo = analyse(tr); if (it.geo.rot) it.geo.prof = profile(tr, it.geo); it.kind = it.geo.rot ? 'tn' : 'fr'; it.src = 'sol';
+        var tr = await I().ui(file); it.geo = analyse(tr); if (it.geo.rot) it.geo.prof = profile(tr, it.geo); else it.geo.hm = hmap(tr, it.geo); it.kind = it.geo.rot ? 'tn' : 'fr'; it.src = 'sol';
       } else if (ext === 'pdf') {
         if (file.size > 40 * 1024 * 1024) throw new Error('big');
         it.pdf = await readPdf(file); it.src = 'pdf'; it.kind = 'pdf';
@@ -4691,7 +4802,7 @@ ${P}
   function chips(it) { return qtys().map(function (q) { return '<span>' + f(q) + t('pcs') + ': ' + f(price(it, q), 2) + ' €</span>'; }).join(''); }
   function opsHtml(it) {
     if (!it.ops || it.iso) return '';
-    return '<details class="qff-ops"' + (it.opsOpen ? ' open' : '') + '><summary>' + esc(t('ops')) + ' · ' + f(it.ops.reduce(function (s2, o) { return s2 + o.t; }, 0), 2) + ' min' + (num(P.kT) !== 1 ? ' × ' + f(P.kT, 2) : '') + '</summary>' + it.ops.map(function (o) { return '<div><span>' + esc(o.n) + '</span><b>' + f(o.t, 2) + ' min</b></div>'; }).join('') + '</details>';
+    return '<details class="qff-ops"' + (it.opsOpen ? ' open' : '') + '><summary>' + esc(t('ops')) + ' · ' + f(it.ops.reduce(function (s2, o) { return s2 + o.t; }, 0), 2) + ' min' + (function () { var kk = it.kind === 'fr' ? P.kF : P.kT; return num(kk) !== 1 ? ' × ' + f(kk, 2) : ''; })() + '</summary>' + it.ops.map(function (o) { return '<div><span>' + esc(o.n) + '</span><b>' + f(o.t, 2) + ' min</b></div>'; }).join('') + '</details>';
   }
   function itemHtml(it, k) {
     var kinds = it.dxf ? [['lz', t('kind').lz], ['no', t('kind').no]] : it.err ? [['no', t('kind').no]] : [['tn', t('kind').tn], ['fr', t('kind').fr], ['no', t('kind').no]];
