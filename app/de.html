@@ -3264,9 +3264,9 @@ ${P}
   function LG() { /* global SF_LANG */ var l = typeof SF_LANG !== 'undefined' ? SF_LANG : window.SF_LANG; return LGS.indexOf(l) >= 0 ? l : 'en'; }
   var T = {
     it: {
-      cVr: "Vc sgrossatura (m/min)", cFr: "Avanzamento sgross. (mm/giro)", cAp: "Passata (mm)", cVf: "Vc finitura (m/min)", cFf: "Avanzamento fin. (mm/giro)", cVd: "Vc foratura (m/min)", cFd: "Avanzamento foratura (mm/giro)", cRpm: "Giri max mandrino", cTc: "Cambio utensile + avvicinamento (min)", opFace: "Sfacciatura", opRough: "Sgrossatura esterna", opFin: "Finitura profilo", opGroove: "Gole", opCenter: "Centrino", opDrill: "Foratura", opBore: "Alesatura interna", opInFin: "Finitura interna e smussi", opCut: "Troncatura", opTools: "Cambi utensile e avvicinamenti", opLoad: "Avanzamento barra / carico", ops: "Lavorazioni stimate", srcCam: "lavorazioni dal solido", rateNote: "Il costo orario è quello di Officina › Macchine › Costi orari: se lo cambi qui cambia anche lì.", rateL: "Costo orario (€/h)", mach: "Macchina (costo orario)", auto: "stima automatica", adv: "Parametri di lavorazione", advNote: "Valori usati per stimare i tempi dal solido. Mettili come lavori tu sulle tue macchine: restano salvati per ogni materiale.", pV: "Sgrossatura (cm³/min)", pA: "Finitura (cm²/min)", pLu: "Carico/scarico a pezzo (min)", pLuF: "Carico/scarico per piazzamento (min)", pCam: "CAM/programma (min)", pSet: "Attrezzaggio (min)", pSetF: "Attrezzaggio per piazzamento (min)", advReset: "Rimetti i valori di partenza", 
+      opUdrill: "Foratura a inserti", opTap: "Maschiatura", ph2: "2ª fase fresatura", opReclamp: "Ripresa del pezzo", opThread: "Filettatura", thInt: "interna", opLoadM: "Carico manuale a battuta", loadL: "Carico al tornio", loadBar: "da barra (spingibarra, troncatura)", loadMan: "spezzoni a mano, a battuta", pLm: "Carico manuale a battuta (min)", rowMat: "Materiale del pezzo", matGen: "come sopra", finW: "finitura ", pdfNoDims: "nel PDF non trovo le misure: carica anche lo STEP con lo stesso nome", cVr: "Vc sgrossatura (m/min)", cFr: "Avanzamento sgross. (mm/giro)", cAp: "Passata (mm)", cVf: "Vc finitura (m/min)", cFf: "Avanzamento fin. (mm/giro)", cVd: "Vc foratura (m/min)", cFd: "Avanzamento foratura (mm/giro)", cRpm: "Giri max mandrino", cTc: "Cambio utensile + avvicinamento (min)", opFace: "Sfacciatura", opRough: "Sgrossatura esterna", opFin: "Finitura profilo", opGroove: "Gole", opCenter: "Centrino", opDrill: "Foratura", opBore: "Alesatura interna", opInFin: "Finitura interna e smussi", opCut: "Troncatura", opTools: "Cambi utensile e avvicinamenti", opLoad: "Avanzamento barra / carico", ops: "Lavorazioni stimate", srcCam: "lavorazioni dal solido", rateNote: "Il costo orario è quello di Officina › Macchine › Costi orari: se lo cambi qui cambia anche lì.", rateL: "Costo orario (€/h)", mach: "Macchina (costo orario)", auto: "stima automatica", adv: "Parametri di lavorazione", advNote: "Valori usati per stimare i tempi dal solido. Mettili come lavori tu sulle tue macchine: restano salvati per ogni materiale.", pV: "Sgrossatura (cm³/min)", pA: "Finitura (cm²/min)", pLu: "Carico/scarico a pezzo (min)", pLuF: "Carico/scarico per piazzamento (min)", pCam: "CAM/programma (min)", pSet: "Attrezzaggio (min)", pSetF: "Attrezzaggio per piazzamento (min)", advReset: "Rimetti i valori di partenza", 
       btn: '⬆ Preventivo da file', title: 'Preventivo da file',
-      lead: 'Carica disegni e programmi insieme: STEP, STL o IGES per tornio e fresa, DXF per il laser, programmi ISO per i tempi veri. Per ogni pezzo calcolo grezzo, tempi e prezzo: controlli e crei il preventivo.',
+      lead: 'Carica disegni e programmi insieme: STEP, STL o IGES per tornio e fresa, DXF per il laser, programmi ISO per i tempi veri, PDF dei disegni per materiale e descrizione. Per ogni pezzo calcolo grezzo, tempi e prezzo: controlli e crei il preventivo.',
       pick: 'Scegli i file', drop: 'oppure trascinali qui', reading: 'Leggo ', of: ' di ',
       mat: 'Materiale', eurkg: 'Prezzo materiale (€/kg)', qty: 'Quantità da quotare', qtyPh: '1, 10, 50, 100',
       laser: 'Laser', lzMat: 'Materiale e gas', lzT: 'Spessore (mm)', lzSheet: 'Lamiera (mm)',
@@ -3275,7 +3275,7 @@ ${P}
       calNote: 'Se i tuoi pezzi veri vengono più lenti della stima, alza il numero (1,2 = +20 %). Vale per i solidi, non per i programmi ISO.',
       kind: { tn: 'Tornio', fr: 'Fresa', lz: 'Laser', no: 'Escludi' },
       dims: 'Misure', stock: 'Grezzo', kg: 'kg grezzo', tpz: "Tempo/pz (min, anche 2:30)", setups: 'Piazzamenti', fix: 'CAM + attrezzaggio (min)',
-      lzQty: 'Pezzi', src: { cam: 'lavorazioni dal solido', sol: 'stima dal solido', iso: 'dal programma ISO', isoS: 'programma ISO + grezzo dal solido', dxf: 'nesting laser' },
+      lzQty: 'Pezzi', src: { pdfOnly: 'stima grossolana dal disegno PDF', pdf: 'disegno PDF', cam: 'lavorazioni dal solido', sol: 'stima dal solido', iso: 'dal programma ISO', isoS: 'programma ISO + grezzo dal solido', dxf: 'nesting laser' },
       price: 'Prezzo/pz', at: ' a ', pcs: ' pz', calcLz: 'calcolato col nesting',
       create: 'Crea il preventivo', addTo: 'Aggiungi al preventivo ', cancel: 'Chiudi', clear: 'Svuota',
       empty: 'Nessun file caricato.', warn: 'Stima indicativa: controlla tempi e prezzi prima di inviare il preventivo.',
@@ -3288,9 +3288,9 @@ ${P}
       mats: { acc: 'Acciaio al carbonio (C40, S355)', leg: 'Acciaio legato (42CrMo4)', inox: 'Inox (AISI 304/316)', all: 'Alluminio', ott: 'Ottone', ghisa: 'Ghisa', ti: 'Titanio', pl: 'Plastica (POM, PA)' }
     },
     en: {
-      cVr: "Roughing Vc (m/min)", cFr: "Roughing feed (mm/rev)", cAp: "Depth of cut (mm)", cVf: "Finishing Vc (m/min)", cFf: "Finishing feed (mm/rev)", cVd: "Drilling Vc (m/min)", cFd: "Drilling feed (mm/rev)", cRpm: "Max spindle rpm", cTc: "Tool change + approach (min)", opFace: "Facing", opRough: "External roughing", opFin: "Profile finishing", opGroove: "Grooves", opCenter: "Centre drill", opDrill: "Drilling", opBore: "Internal boring", opInFin: "Internal finishing and chamfers", opCut: "Part-off", opTools: "Tool changes and approaches", opLoad: "Bar feed / loading", ops: "Estimated operations", srcCam: "operations from solid", rateNote: "The hourly cost is the one in Shop › Machines › Hourly costs: change it here and it changes there too.", rateL: "Hourly cost (€/h)", mach: "Machine (hourly cost)", auto: "automatic estimate", adv: "Machining parameters", advNote: "Values used to estimate times from the solid. Set them the way you work on your machines: they are saved for each material.", pV: "Roughing (cm³/min)", pA: "Finishing (cm²/min)", pLu: "Load/unload per part (min)", pLuF: "Load/unload per setup (min)", pCam: "CAM/programming (min)", pSet: "Setup (min)", pSetF: "Setup per fixture (min)", advReset: "Back to starting values", 
+      opUdrill: "Insert drilling", opTap: "Tapping", ph2: "2nd op milling", opReclamp: "Re-clamping the part", opThread: "Threading", thInt: "internal", opLoadM: "Manual loading against stop", loadL: "Lathe loading", loadBar: "from bar (bar feeder, part-off)", loadMan: "blanks by hand, against stop", pLm: "Manual loading against stop (min)", rowMat: "Part material", matGen: "as above", finW: "finish ", pdfNoDims: "no dimensions found in the PDF: load the STEP with the same name too", cVr: "Roughing Vc (m/min)", cFr: "Roughing feed (mm/rev)", cAp: "Depth of cut (mm)", cVf: "Finishing Vc (m/min)", cFf: "Finishing feed (mm/rev)", cVd: "Drilling Vc (m/min)", cFd: "Drilling feed (mm/rev)", cRpm: "Max spindle rpm", cTc: "Tool change + approach (min)", opFace: "Facing", opRough: "External roughing", opFin: "Profile finishing", opGroove: "Grooves", opCenter: "Centre drill", opDrill: "Drilling", opBore: "Internal boring", opInFin: "Internal finishing and chamfers", opCut: "Part-off", opTools: "Tool changes and approaches", opLoad: "Bar feed / loading", ops: "Estimated operations", srcCam: "operations from solid", rateNote: "The hourly cost is the one in Shop › Machines › Hourly costs: change it here and it changes there too.", rateL: "Hourly cost (€/h)", mach: "Machine (hourly cost)", auto: "automatic estimate", adv: "Machining parameters", advNote: "Values used to estimate times from the solid. Set them the way you work on your machines: they are saved for each material.", pV: "Roughing (cm³/min)", pA: "Finishing (cm²/min)", pLu: "Load/unload per part (min)", pLuF: "Load/unload per setup (min)", pCam: "CAM/programming (min)", pSet: "Setup (min)", pSetF: "Setup per fixture (min)", advReset: "Back to starting values", 
       btn: '⬆ Quote from files', title: 'Quote from files',
-      lead: 'Upload drawings and programs together: STEP, STL or IGES for turning and milling, DXF for the laser, ISO programs for real times. For each part I work out stock, times and price: you check and create the quote.',
+      lead: 'Upload drawings and programs together: STEP, STL or IGES for turning and milling, DXF for the laser, ISO programs for real times, PDF drawings for material and description. For each part I work out stock, times and price: you check and create the quote.',
       pick: 'Choose files', drop: 'or drop them here', reading: 'Reading ', of: ' of ',
       mat: 'Material', eurkg: 'Material price (€/kg)', qty: 'Quantities to quote', qtyPh: '1, 10, 50, 100',
       laser: 'Laser', lzMat: 'Material and gas', lzT: 'Thickness (mm)', lzSheet: 'Sheet (mm)',
@@ -3299,7 +3299,7 @@ ${P}
       calNote: 'If your real parts take longer than the estimate, raise the number (1.2 = +20%). Applies to solids, not to ISO programs.',
       kind: { tn: 'Lathe', fr: 'Mill', lz: 'Laser', no: 'Skip' },
       dims: 'Size', stock: 'Stock', kg: 'stock kg', tpz: "Time/pc (min, also 2:30)", setups: 'Setups', fix: 'CAM + setup (min)',
-      lzQty: 'Pieces', src: { cam: 'operations from solid', sol: 'estimate from solid', iso: 'from ISO program', isoS: 'ISO program + stock from solid', dxf: 'laser nesting' },
+      lzQty: 'Pieces', src: { pdfOnly: 'rough estimate from the PDF drawing', pdf: 'PDF drawing', cam: 'operations from solid', sol: 'estimate from solid', iso: 'from ISO program', isoS: 'ISO program + stock from solid', dxf: 'laser nesting' },
       price: 'Price/pc', at: ' at ', pcs: ' pcs', calcLz: 'worked out with the nesting',
       create: 'Create the quote', addTo: 'Add to quote ', cancel: 'Close', clear: 'Clear',
       empty: 'No files loaded.', warn: 'Rough estimate: check times and prices before sending the quote.',
@@ -3312,9 +3312,9 @@ ${P}
       mats: { acc: 'Carbon steel (C45, S355)', leg: 'Alloy steel (42CrMo4)', inox: 'Stainless (304/316)', all: 'Aluminium', ott: 'Brass', ghisa: 'Cast iron', ti: 'Titanium', pl: 'Plastic (POM, PA)' }
     },
     de: {
-      cVr: "Vc Schruppen (m/min)", cFr: "Vorschub Schruppen (mm/U)", cAp: "Zustellung (mm)", cVf: "Vc Schlichten (m/min)", cFf: "Vorschub Schlichten (mm/U)", cVd: "Vc Bohren (m/min)", cFd: "Vorschub Bohren (mm/U)", cRpm: "Max. Spindeldrehzahl", cTc: "Werkzeugwechsel + Anfahren (min)", opFace: "Plandrehen", opRough: "Außen schruppen", opFin: "Kontur schlichten", opGroove: "Einstiche", opCenter: "Zentrieren", opDrill: "Bohren", opBore: "Innen ausdrehen", opInFin: "Innen schlichten und Fasen", opCut: "Abstechen", opTools: "Werkzeugwechsel und Anfahren", opLoad: "Stangenvorschub / Laden", ops: "Geschätzte Bearbeitungen", srcCam: "Bearbeitungen aus dem Modell", rateNote: "Der Stundensatz ist der aus Werkstatt › Maschinen › Stundensätze: änderst du ihn hier, ändert er sich auch dort.", rateL: "Stundensatz (€/h)", mach: "Maschine (Stundensatz)", auto: "automatische Schätzung", adv: "Bearbeitungsparameter", advNote: "Werte zur Zeitschätzung aus dem Modell. Stelle sie so ein, wie du auf deinen Maschinen arbeitest: sie werden je Werkstoff gespeichert.", pV: "Schruppen (cm³/min)", pA: "Schlichten (cm²/min)", pLu: "Be-/Entladen pro Teil (min)", pLuF: "Be-/Entladen pro Aufspannung (min)", pCam: "CAM/Programm (min)", pSet: "Rüsten (min)", pSetF: "Rüsten pro Aufspannung (min)", advReset: "Startwerte wiederherstellen", 
+      opUdrill: "Bohren mit Wendeplatten", opTap: "Gewindebohren", ph2: "2. Aufspannung Fräsen", opReclamp: "Teil umspannen", opThread: "Gewindedrehen", thInt: "innen", opLoadM: "Manuelles Laden auf Anschlag", loadL: "Beladen Drehmaschine", loadBar: "von der Stange (Stangenlader, Abstechen)", loadMan: "Rohlinge von Hand, auf Anschlag", pLm: "Manuelles Laden auf Anschlag (min)", rowMat: "Werkstoff des Teils", matGen: "wie oben", finW: "Oberfläche ", pdfNoDims: "keine Maße im PDF gefunden: lade auch das STEP mit gleichem Namen", cVr: "Vc Schruppen (m/min)", cFr: "Vorschub Schruppen (mm/U)", cAp: "Zustellung (mm)", cVf: "Vc Schlichten (m/min)", cFf: "Vorschub Schlichten (mm/U)", cVd: "Vc Bohren (m/min)", cFd: "Vorschub Bohren (mm/U)", cRpm: "Max. Spindeldrehzahl", cTc: "Werkzeugwechsel + Anfahren (min)", opFace: "Plandrehen", opRough: "Außen schruppen", opFin: "Kontur schlichten", opGroove: "Einstiche", opCenter: "Zentrieren", opDrill: "Bohren", opBore: "Innen ausdrehen", opInFin: "Innen schlichten und Fasen", opCut: "Abstechen", opTools: "Werkzeugwechsel und Anfahren", opLoad: "Stangenvorschub / Laden", ops: "Geschätzte Bearbeitungen", srcCam: "Bearbeitungen aus dem Modell", rateNote: "Der Stundensatz ist der aus Werkstatt › Maschinen › Stundensätze: änderst du ihn hier, ändert er sich auch dort.", rateL: "Stundensatz (€/h)", mach: "Maschine (Stundensatz)", auto: "automatische Schätzung", adv: "Bearbeitungsparameter", advNote: "Werte zur Zeitschätzung aus dem Modell. Stelle sie so ein, wie du auf deinen Maschinen arbeitest: sie werden je Werkstoff gespeichert.", pV: "Schruppen (cm³/min)", pA: "Schlichten (cm²/min)", pLu: "Be-/Entladen pro Teil (min)", pLuF: "Be-/Entladen pro Aufspannung (min)", pCam: "CAM/Programm (min)", pSet: "Rüsten (min)", pSetF: "Rüsten pro Aufspannung (min)", advReset: "Startwerte wiederherstellen", 
       btn: '⬆ Angebot aus Dateien', title: 'Angebot aus Dateien',
-      lead: 'Lade Zeichnungen und Programme zusammen hoch: STEP, STL oder IGES für Drehen und Fräsen, DXF für den Laser, ISO-Programme für echte Zeiten. Für jedes Teil berechne ich Rohteil, Zeiten und Preis: du prüfst und erstellst das Angebot.',
+      lead: 'Lade Zeichnungen und Programme zusammen hoch: STEP, STL oder IGES für Drehen und Fräsen, DXF für den Laser, ISO-Programme für echte Zeiten, PDF-Zeichnungen für Werkstoff und Benennung. Für jedes Teil berechne ich Rohteil, Zeiten und Preis: du prüfst und erstellst das Angebot.',
       pick: 'Dateien wählen', drop: 'oder hierher ziehen', reading: 'Lese ', of: ' von ',
       mat: 'Werkstoff', eurkg: 'Materialpreis (€/kg)', qty: 'Mengen im Angebot', qtyPh: '1, 10, 50, 100',
       laser: 'Laser', lzMat: 'Werkstoff und Gas', lzT: 'Dicke (mm)', lzSheet: 'Blech (mm)',
@@ -3323,7 +3323,7 @@ ${P}
       calNote: 'Wenn deine echten Teile länger dauern als die Schätzung, erhöhe den Wert (1,2 = +20 %). Gilt für Volumenmodelle, nicht für ISO-Programme.',
       kind: { tn: 'Drehen', fr: 'Fräsen', lz: 'Laser', no: 'Weglassen' },
       dims: 'Maße', stock: 'Rohteil', kg: 'kg Rohteil', tpz: "Zeit/Stk (min, auch 2:30)", setups: 'Aufspannungen', fix: 'CAM + Rüsten (min)',
-      lzQty: 'Stück', src: { cam: 'Bearbeitungen aus dem Modell', sol: 'Schätzung aus dem Modell', iso: 'aus dem ISO-Programm', isoS: 'ISO-Programm + Rohteil aus dem Modell', dxf: 'Laser-Verschachtelung' },
+      lzQty: 'Stück', src: { pdfOnly: 'grobe Schätzung aus der PDF-Zeichnung', pdf: 'PDF-Zeichnung', cam: 'Bearbeitungen aus dem Modell', sol: 'Schätzung aus dem Modell', iso: 'aus dem ISO-Programm', isoS: 'ISO-Programm + Rohteil aus dem Modell', dxf: 'Laser-Verschachtelung' },
       price: 'Preis/Stk', at: ' bei ', pcs: ' Stk', calcLz: 'mit der Verschachtelung berechnet',
       create: 'Angebot erstellen', addTo: 'Zum Angebot hinzufügen ', cancel: 'Schließen', clear: 'Leeren',
       empty: 'Keine Dateien geladen.', warn: 'Grobe Schätzung: prüfe Zeiten und Preise, bevor du das Angebot sendest.',
@@ -3336,9 +3336,9 @@ ${P}
       mats: { acc: 'Baustahl (C45, S355)', leg: 'Legierter Stahl (42CrMo4)', inox: 'Edelstahl (1.4301/1.4404)', all: 'Aluminium', ott: 'Messing', ghisa: 'Guss', ti: 'Titan', pl: 'Kunststoff (POM, PA)' }
     },
     fr: {
-      cVr: "Vc ébauche (m/min)", cFr: "Avance ébauche (mm/tr)", cAp: "Passe (mm)", cVf: "Vc finition (m/min)", cFf: "Avance finition (mm/tr)", cVd: "Vc perçage (m/min)", cFd: "Avance perçage (mm/tr)", cRpm: "Vitesse broche max (tr/min)", cTc: "Changement d’outil + approche (min)", opFace: "Dressage", opRough: "Ébauche extérieure", opFin: "Finition du profil", opGroove: "Gorges", opCenter: "Centrage", opDrill: "Perçage", opBore: "Alésage intérieur", opInFin: "Finition intérieure et chanfreins", opCut: "Tronçonnage", opTools: "Changements d’outil et approches", opLoad: "Avance barre / chargement", ops: "Usinages estimés", srcCam: "usinages depuis le solide", rateNote: "Le coût horaire est celui d’Atelier › Machines › Coûts horaires : si tu le changes ici, il change aussi là-bas.", rateL: "Coût horaire (€/h)", mach: "Machine (coût horaire)", auto: "estimation automatique", adv: "Paramètres d’usinage", advNote: "Valeurs utilisées pour estimer les temps depuis le solide. Règle-les comme tu travailles sur tes machines : elles sont gardées pour chaque matière.", pV: "Ébauche (cm³/min)", pA: "Finition (cm²/min)", pLu: "Chargement/déchargement par pièce (min)", pLuF: "Chargement/déchargement par montage (min)", pCam: "CAM/programme (min)", pSet: "Réglage (min)", pSetF: "Réglage par montage (min)", advReset: "Revenir aux valeurs de départ", 
+      opUdrill: "Perçage à plaquettes", opTap: "Taraudage", ph2: "2e phase fraisage", opReclamp: "Reprise de la pièce", opThread: "Filetage", thInt: "intérieur", opLoadM: "Chargement manuel en butée", loadL: "Chargement du tour", loadBar: "depuis la barre (ravitailleur, tronçonnage)", loadMan: "lopins à la main, en butée", pLm: "Chargement manuel en butée (min)", rowMat: "Matière de la pièce", matGen: "comme au-dessus", finW: "finition ", pdfNoDims: "pas de cotes trouvées dans le PDF : charge aussi le STEP du même nom", cVr: "Vc ébauche (m/min)", cFr: "Avance ébauche (mm/tr)", cAp: "Passe (mm)", cVf: "Vc finition (m/min)", cFf: "Avance finition (mm/tr)", cVd: "Vc perçage (m/min)", cFd: "Avance perçage (mm/tr)", cRpm: "Vitesse broche max (tr/min)", cTc: "Changement d’outil + approche (min)", opFace: "Dressage", opRough: "Ébauche extérieure", opFin: "Finition du profil", opGroove: "Gorges", opCenter: "Centrage", opDrill: "Perçage", opBore: "Alésage intérieur", opInFin: "Finition intérieure et chanfreins", opCut: "Tronçonnage", opTools: "Changements d’outil et approches", opLoad: "Avance barre / chargement", ops: "Usinages estimés", srcCam: "usinages depuis le solide", rateNote: "Le coût horaire est celui d’Atelier › Machines › Coûts horaires : si tu le changes ici, il change aussi là-bas.", rateL: "Coût horaire (€/h)", mach: "Machine (coût horaire)", auto: "estimation automatique", adv: "Paramètres d’usinage", advNote: "Valeurs utilisées pour estimer les temps depuis le solide. Règle-les comme tu travailles sur tes machines : elles sont gardées pour chaque matière.", pV: "Ébauche (cm³/min)", pA: "Finition (cm²/min)", pLu: "Chargement/déchargement par pièce (min)", pLuF: "Chargement/déchargement par montage (min)", pCam: "CAM/programme (min)", pSet: "Réglage (min)", pSetF: "Réglage par montage (min)", advReset: "Revenir aux valeurs de départ", 
       btn: '⬆ Devis depuis des fichiers', title: 'Devis depuis des fichiers',
-      lead: 'Charge plans et programmes ensemble : STEP, STL ou IGES pour le tournage et le fraisage, DXF pour le laser, programmes ISO pour les vrais temps. Pour chaque pièce je calcule brut, temps et prix : tu vérifies et tu crées le devis.',
+      lead: 'Charge plans et programmes ensemble : STEP, STL ou IGES pour le tournage et le fraisage, DXF pour le laser, programmes ISO pour les vrais temps, plans PDF pour la matière et la désignation. Pour chaque pièce je calcule brut, temps et prix : tu vérifies et tu crées le devis.',
       pick: 'Choisir les fichiers', drop: 'ou glisse-les ici', reading: 'Lecture ', of: ' sur ',
       mat: 'Matière', eurkg: 'Prix matière (€/kg)', qty: 'Quantités à chiffrer', qtyPh: '1, 10, 50, 100',
       laser: 'Laser', lzMat: 'Matière et gaz', lzT: 'Épaisseur (mm)', lzSheet: 'Tôle (mm)',
@@ -3347,7 +3347,7 @@ ${P}
       calNote: 'Si tes vraies pièces prennent plus de temps que l’estimation, augmente le chiffre (1,2 = +20 %). Vaut pour les solides, pas pour les programmes ISO.',
       kind: { tn: 'Tour', fr: 'Fraiseuse', lz: 'Laser', no: 'Exclure' },
       dims: 'Dimensions', stock: 'Brut', kg: 'kg brut', tpz: "Temps/pce (min, aussi 2:30)", setups: 'Montages', fix: 'CAM + réglage (min)',
-      lzQty: 'Pièces', src: { cam: 'usinages depuis le solide', sol: 'estimation depuis le solide', iso: 'depuis le programme ISO', isoS: 'programme ISO + brut depuis le solide', dxf: 'imbrication laser' },
+      lzQty: 'Pièces', src: { pdfOnly: 'estimation grossière depuis le plan PDF', pdf: 'plan PDF', cam: 'usinages depuis le solide', sol: 'estimation depuis le solide', iso: 'depuis le programme ISO', isoS: 'programme ISO + brut depuis le solide', dxf: 'imbrication laser' },
       price: 'Prix/pce', at: ' à ', pcs: ' pces', calcLz: 'calculé avec l’imbrication',
       create: 'Créer le devis', addTo: 'Ajouter au devis ', cancel: 'Fermer', clear: 'Vider',
       empty: 'Aucun fichier chargé.', warn: 'Estimation indicative : vérifie temps et prix avant d’envoyer le devis.',
@@ -3360,9 +3360,9 @@ ${P}
       mats: { acc: 'Acier au carbone (C45, S355)', leg: 'Acier allié (42CrMo4)', inox: 'Inox (304/316)', all: 'Aluminium', ott: 'Laiton', ghisa: 'Fonte', ti: 'Titane', pl: 'Plastique (POM, PA)' }
     },
     es: {
-      cVr: "Vc desbaste (m/min)", cFr: "Avance desbaste (mm/rev)", cAp: "Pasada (mm)", cVf: "Vc acabado (m/min)", cFf: "Avance acabado (mm/rev)", cVd: "Vc taladrado (m/min)", cFd: "Avance taladrado (mm/rev)", cRpm: "Rpm máx. del husillo", cTc: "Cambio de herramienta + aproximación (min)", opFace: "Refrentado", opRough: "Desbaste exterior", opFin: "Acabado del perfil", opGroove: "Ranuras", opCenter: "Centrado", opDrill: "Taladrado", opBore: "Mandrinado interior", opInFin: "Acabado interior y chaflanes", opCut: "Tronzado", opTools: "Cambios de herramienta y aproximaciones", opLoad: "Avance de barra / carga", ops: "Operaciones estimadas", srcCam: "operaciones desde el sólido", rateNote: "El coste horario es el de Taller › Máquinas › Costes horarios: si lo cambias aquí, cambia también allí.", rateL: "Coste horario (€/h)", mach: "Máquina (coste horario)", auto: "estimación automática", adv: "Parámetros de mecanizado", advNote: "Valores usados para estimar los tiempos desde el sólido. Ponlos como trabajas en tus máquinas: se guardan para cada material.", pV: "Desbaste (cm³/min)", pA: "Acabado (cm²/min)", pLu: "Carga/descarga por pieza (min)", pLuF: "Carga/descarga por amarre (min)", pCam: "CAM/programa (min)", pSet: "Preparación (min)", pSetF: "Preparación por amarre (min)", advReset: "Volver a los valores iniciales", 
+      opUdrill: "Taladrado con plaquitas", opTap: "Roscado con macho", ph2: "2ª fase fresado", opReclamp: "Recolocar la pieza", opThread: "Roscado", thInt: "interior", opLoadM: "Carga manual a tope", loadL: "Carga del torno", loadBar: "desde barra (alimentador, tronzado)", loadMan: "tochos a mano, a tope", pLm: "Carga manual a tope (min)", rowMat: "Material de la pieza", matGen: "como arriba", finW: "acabado ", pdfNoDims: "no encuentro medidas en el PDF: carga también el STEP con el mismo nombre", cVr: "Vc desbaste (m/min)", cFr: "Avance desbaste (mm/rev)", cAp: "Pasada (mm)", cVf: "Vc acabado (m/min)", cFf: "Avance acabado (mm/rev)", cVd: "Vc taladrado (m/min)", cFd: "Avance taladrado (mm/rev)", cRpm: "Rpm máx. del husillo", cTc: "Cambio de herramienta + aproximación (min)", opFace: "Refrentado", opRough: "Desbaste exterior", opFin: "Acabado del perfil", opGroove: "Ranuras", opCenter: "Centrado", opDrill: "Taladrado", opBore: "Mandrinado interior", opInFin: "Acabado interior y chaflanes", opCut: "Tronzado", opTools: "Cambios de herramienta y aproximaciones", opLoad: "Avance de barra / carga", ops: "Operaciones estimadas", srcCam: "operaciones desde el sólido", rateNote: "El coste horario es el de Taller › Máquinas › Costes horarios: si lo cambias aquí, cambia también allí.", rateL: "Coste horario (€/h)", mach: "Máquina (coste horario)", auto: "estimación automática", adv: "Parámetros de mecanizado", advNote: "Valores usados para estimar los tiempos desde el sólido. Ponlos como trabajas en tus máquinas: se guardan para cada material.", pV: "Desbaste (cm³/min)", pA: "Acabado (cm²/min)", pLu: "Carga/descarga por pieza (min)", pLuF: "Carga/descarga por amarre (min)", pCam: "CAM/programa (min)", pSet: "Preparación (min)", pSetF: "Preparación por amarre (min)", advReset: "Volver a los valores iniciales", 
       btn: '⬆ Presupuesto desde archivos', title: 'Presupuesto desde archivos',
-      lead: 'Carga planos y programas a la vez: STEP, STL o IGES para torno y fresadora, DXF para el láser, programas ISO para los tiempos reales. Para cada pieza calculo bruto, tiempos y precio: tú lo revisas y creas el presupuesto.',
+      lead: 'Carga planos y programas a la vez: STEP, STL o IGES para torno y fresadora, DXF para el láser, programas ISO para los tiempos reales, planos PDF para material y descripción. Para cada pieza calculo bruto, tiempos y precio: tú lo revisas y creas el presupuesto.',
       pick: 'Elegir archivos', drop: 'o arrástralos aquí', reading: 'Leyendo ', of: ' de ',
       mat: 'Material', eurkg: 'Precio del material (€/kg)', qty: 'Cantidades a presupuestar', qtyPh: '1, 10, 50, 100',
       laser: 'Láser', lzMat: 'Material y gas', lzT: 'Espesor (mm)', lzSheet: 'Chapa (mm)',
@@ -3371,7 +3371,7 @@ ${P}
       calNote: 'Si tus piezas reales tardan más que la estimación, sube el número (1,2 = +20 %). Vale para los sólidos, no para los programas ISO.',
       kind: { tn: 'Torno', fr: 'Fresadora', lz: 'Láser', no: 'Excluir' },
       dims: 'Medidas', stock: 'Bruto', kg: 'kg bruto', tpz: "Tiempo/pza (min, también 2:30)", setups: 'Amarres', fix: 'CAM + preparación (min)',
-      lzQty: 'Piezas', src: { cam: 'operaciones desde el sólido', sol: 'estimación desde el sólido', iso: 'desde el programa ISO', isoS: 'programa ISO + bruto desde el sólido', dxf: 'anidado láser' },
+      lzQty: 'Piezas', src: { pdfOnly: 'estimación aproximada desde el plano PDF', pdf: 'plano PDF', cam: 'operaciones desde el sólido', sol: 'estimación desde el sólido', iso: 'desde el programa ISO', isoS: 'programa ISO + bruto desde el sólido', dxf: 'anidado láser' },
       price: 'Precio/pza', at: ' a ', pcs: ' pzas', calcLz: 'calculado con el anidado',
       create: 'Crear el presupuesto', addTo: 'Añadir al presupuesto ', cancel: 'Cerrar', clear: 'Vaciar',
       empty: 'Ningún archivo cargado.', warn: 'Estimación orientativa: revisa tiempos y precios antes de enviar el presupuesto.',
@@ -3404,7 +3404,10 @@ ${P}
   var P = Object.assign({ mat: 'acc', eur: {}, qty: '1, 10, 50, 100', kT: 1, kF: 1 }, load());
   var S = { items: [], busy: '', open: false };
   function I() { return window.__SFI; }
-  function mat() { return MATS.filter(function (m) { return m.k === P.mat; })[0] || MATS[0]; }
+  function cap(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
+  var CUR = null; // riga che si sta calcolando: può avere un materiale suo (letto dal PDF o scelto a mano)
+  function mat() { var k = CUR && CUR.mat ? CUR.mat : P.mat; return MATS.filter(function (m) { return m.k === k; })[0] || MATS[0]; }
+  function withIt(it, fn) { var o = CUR; CUR = it; try { return fn(); } finally { CUR = o; } }
   function eurKg() { var m = mat(); return P.eur[m.k] != null ? +P.eur[m.k] : m.eur; }
   function num(v) { var x = parseFloat(String(v == null ? '' : v).replace(',', '.')); return isFinite(x) ? x : 0; }
   function loc() { /* global SF_LOCALE */ return (typeof SF_LOCALE !== 'undefined' && SF_LOCALE) || (LG() === 'en' ? 'en-GB' : LG() + '-' + LG().toUpperCase()); }
@@ -3459,7 +3462,7 @@ ${P}
   function stockFor(it) {
     var g = it.geo, m = mat();
     if (it.kind === 'tn' && g.rot) {
-      var D = g.rot.D, bar = BARS.filter(function (b) { return b >= D + 2; })[0] || Math.ceil(D + 5), L = Math.ceil(g.rot.L + 6);
+      var D = g.rot.D, pb = it.pd && it.pd.bar >= D ? it.pd.bar : 0, bar = pb || BARS.filter(function (b) { return b >= D + 2; })[0] || Math.ceil(D + 5), L = Math.ceil(g.rot.L + (loadOf(it) === 'man' ? 3 : 6));
       var vs = Math.PI / 4 * bar * bar * L;
       return { txt: t('bar') + f(bar) + ' × ' + f(L) + ' mm', V: vs, kg: vs * m.rho / 1e6, bar: bar };
     }
@@ -3468,7 +3471,8 @@ ${P}
   }
   // tempi stimati dal solido (minuti)
   // parametri: valori del materiale + quelli scritti da te (Parametri di lavorazione), salvati sul dispositivo
-  var DEF = { tn: { lu: 0.9, cam: 30, set: 40, tc: 0.12 }, fr: { lu: 1.5, cam: 30, set: 30, tc: 0.12 } };
+  function loadOf(it) { return (it && it.load) || P.load || 'bar'; }
+  var DEF = { tn: { lu: 0.9, lm: 0.2, cam: 30, set: 40, tc: 0.12 }, fr: { lu: 1.5, cam: 30, set: 30, tc: 0.12 } };
   function par(kind, key) {
     var m = mat(), ov = (P.mx && P.mx[m.k]) || {}, dv = (P.dv && P.dv[kind]) || {};
     if (key === 'v' || key === 'a') { var k2 = key + (kind === 'tn' ? 'T' : 'F'); return ov[k2] > 0 ? +ov[k2] : m[k2]; }
@@ -3479,7 +3483,7 @@ ${P}
     var g = it.geo, st = stockFor(it), vr = Math.max(0, st.V - g.V) / 1000, area = g.A / 100;
     if (it.kind === 'tn') {
       var cm = g.prof ? camTurn(it) : null;
-      if (cm) { it.ops = cm.ops; return { t: cm.t * (num(P.kT) || 1), setups: 1, fix: fixFor('tn', 1) }; }
+      if (cm) { it.ops = cm.ops; it.ph2 = cm.ph2; return { t: cm.t * (num(P.kT) || 1), setups: cm.ph2 ? 2 : 1, fix: fixFor('tn', 1) + (cm.ph2 ? par('tn', 'set') * 0.5 + par('tn', 'cam') * 0.5 : 0) }; }
       it.ops = null;
       var tt = vr / par('tn', 'v') + area * 0.8 / par('tn', 'a') + par('tn', 'lu');
       return { t: tt * (num(P.kT) || 1), setups: 1, fix: fixFor('tn', 1) };
@@ -3553,24 +3557,63 @@ ${P}
     if (hasBore) {
       var rmn = Math.min.apply(null, bores), depth = bores.length * dz, Dd = Math.min(2 * rmn, 32);
       op(t('opCenter'), 0.08);
-      op(t('opDrill') + ' Ø' + f(Dd, 1), (depth + 3) / (fd * rpm(Dd, vd)) * (depth > 3 * Dd ? 1.35 : 1));
-      var rest = 0; for (k = 0; k <= N; k++) if (inn[k] > Dd / 2 + 0.3) rest += (Math.PI * (inn[k] * inn[k] - Dd * Dd / 4)) * dz;
+      // foro grande e profondo: punta a inserti sul tratto largo, punta piccola solo dove serve
+      var big = [], bl = 0; for (k = 0; k <= N; k++) if (inn[k] > 0 && inn[k] >= Dd / 2 + 3) { big.push(inn[k]); bl += dz; }
+      var Du = big.length ? Math.min(2 * Math.min.apply(null, big), 40) : 0;
+      if (Du >= Dd + 6 && bl > Du * 0.6) {
+        Du = Math.floor(Du - 1); op(t('opUdrill') + ' Ø' + f(Du, 0), (bl + 3) / (0.08 * rpm(Du, vd * 2.4)) + 0.05);
+        var dl = Math.max(0, depth - bl); if (dl > 0.5) op(t('opDrill') + ' Ø' + f(Dd, 1), (dl + 3) / (fd * rpm(Dd, vd)) * (dl > 3 * Dd ? 1.35 : 1));
+      } else { Du = 0; op(t('opDrill') + ' Ø' + f(Dd, 1), (depth + 3) / (fd * rpm(Dd, vd)) * (depth > 3 * Dd ? 1.35 : 1)); }
+      var rest = 0; for (k = 0; k <= N; k++) { var d0 = Du && inn[k] >= Du / 2 ? Du : Dd; if (inn[k] > d0 / 2 + 0.3) rest += (Math.PI * (inn[k] * inn[k] - d0 * d0 / 4)) * dz; }
       if (rest > 0) op(t('opBore'), rest / (vr * 0.6 * 1000 * fr * ap) + 0.1);
       var ich = 0; for (k = 1; k <= N; k++) if (inn[k] > 0 && inn[k - 1] > 0) ich += Math.abs(inn[k] - inn[k - 1]);
       if (ich > 0.3 || rest > 0) op(t('opInFin'), (ich + (rest > 0 ? depth : 0)) / (ff * rpm(2 * rmn, vf)) + 0.05);
     }
-    // troncatura
-    var rEnd = hasBore ? Math.max(inn[N], inn[Math.max(0, N - 3)]) : 0; op(t('opCut'), radial(Rb, rEnd, vg, fg));
+    // filetti letti dal disegno PDF (il solido di solito non li ha)
+    var cross = [];
+    function onAxis(R0, tol) { for (k = 0; k <= N; k++) if (Math.abs(out[k] - R0) < tol || (inn[k] > 0 && Math.abs(inn[k] - R0) < tol)) return true; return false; }
+    (it.pd && it.pd.th || []).forEach(function (th) {
+      var R0 = th.D / 2;
+      var coax = false; for (k = 0; k <= N; k++) { if ((out[k] > R0 - th.p * 1.3 && out[k] < R0 + 0.5) || (inn[k] > 0 && inn[k] > R0 - th.p * 1.3 && inn[k] < R0 + 0.5)) { coax = true; break; } }
+      if (!coax) { cross.push({ d: th.D - th.p, th: th }); return; }
+      var ext = !hasBore || R0 > Math.max.apply(null, inn) + 1, Lt = 0;
+      for (k = 0; k <= N; k++) { var rr = ext ? out[k] : inn[k]; if (rr > R0 - th.p * 1.3 && rr < R0 + 0.5) Lt += dz; }
+      if (Lt < th.p * 3) Lt = Math.min(pr.L / 2, th.D);
+      if (!ext && th.D <= 16) { op(t('opTap') + ' ' + th.n, 2 * (Lt + 2) / (th.p * rpm(th.D, 10)) + 0.05); return; }
+      var passes = Math.ceil(0.61 * th.p / 0.12) + 2, nT = rpm(th.D, vr * 0.6);
+      op(t('opThread') + ' ' + th.n + (ext ? '' : ' ' + t('thInt')), passes * ((Lt + 3 * th.p) / (th.p * nT) + 0.04));
+    });
+    // fori trasversali dal disegno (Ø piccoli che non sono sul profilo)
+    var Dp = Math.max.apply(null, out);
+    var cand = (it.pd && it.pd.dias || []).slice();
+    if (it.pd && g.rot.fr < 0.995) (it.pd.nums || []).forEach(function (v) { if (v % 1 && cand.indexOf(v) < 0) cand.push(v); }); // es. Ø4,25 disegnato come simbolo
+    if (g.rot.fr >= 0.995) cross = []; // pezzo tutto di rivoluzione: niente fori trasversali
+    else cand.forEach(function (d) { if (d < Dp * 0.35 && d >= 1 && !onAxis(d / 2, 0.3) && !cross.some(function (c) { return Math.abs(c.d - d) < 0.3; })) cross.push({ d: d }); });
+    // troncatura (solo da barra; a spezzoni il pezzo è già tagliato)
+    var man = loadOf(it) === 'man';
+    var rEnd = hasBore ? Math.max(inn[N], inn[Math.max(0, N - 3)]) : 0; if (!man) op(t('opCut'), radial(Rb, rEnd, vg, fg));
     var tools = Math.max(1, ops.length - 1); // sfacciatura e sgrossatura con lo stesso utensile
     op(t('opTools') + ' (' + tools + ')', tools * tc);
-    op(t('opLoad'), par('tn', 'lu'));
+    op(man ? t('opLoadM') : t('opLoad'), par('tn', man ? 'lm' : 'lu'));
+    // 2ª fase di fresatura (fori trasversali, maschiature) con utensili motorizzati o sul centro di lavoro
+    var ph2 = 0;
+    if (cross.length) {
+      var Rw = Dp / 2, ri = hasBore ? Math.max.apply(null, inn) : 0, wall = Math.max(3, Rw - ri) + 2, n2 = 0, pre = t('ph2') + ' · ';
+      cross.forEach(function (c) {
+        var tm = 0.06 + (wall + 1) / (fd * rpm(c.d, vd)) + 0.35; // posizionamento asse C/Y, cambio modo mandrino, smusso if (c.th) tm += 2 * (wall + 1) / (c.th.p * rpm(c.th.D, 8)) + 0.05;
+        op(pre + (c.th ? t('opTap') + ' ' + c.th.n : t('opDrill') + ' Ø' + f(c.d, 2)), tm); ph2 += tm; n2 += c.th ? 2 : 1;
+      });
+      var t2 = (n2 + 1) * tc; op(pre + t('opTools') + ' (' + (n2 + 1) + ')', t2); ph2 += t2;
+      var lr = par('tn', 'lm') * 2; op(pre + t('opReclamp'), lr); ph2 += lr;
+    }
     var tot = ops.reduce(function (s, o) { return s + o.t; }, 0);
-    return { t: tot, ops: ops };
+    return { t: tot, ops: ops, ph2: ph2 };
   }
-  function refresh(it) {
+  function refresh(it) { return withIt(it, function () { refresh_(it); }); }
+  function refresh_(it) {
     if (it.geo && (it.kind === 'tn' || it.kind === 'fr')) {
       it.stock = stockFor(it);
-      if (!it.iso) { var e = estimate(it); it.src = it.ops ? 'cam' : 'sol'; if (!it.edT) it.t = e.t; if (!it.edS) it.setups = e.setups; if (!it.edF) it.fix = e.fix; }
+      if (!it.iso) { var e = estimate(it); it.src = it.ops ? 'cam' : it.geo.rough ? 'pdfOnly' : it.iso ? it.src : 'sol'; if (!it.edT) it.t = e.t; if (!it.edS) it.setups = e.setups; if (!it.edF) it.fix = e.fix; }
     }
   }
   function rates() { try { return (I().Bt() || []).filter(function (x) { return x && x.dep !== 'lz'; }); } catch (e) { return []; } }
@@ -3583,7 +3626,8 @@ ${P}
   }
   function mins(x) { var s = String(x == null ? '' : x).trim(), m = /^(\d+)\s*[:']\s*(\d{1,2})$/.exec(s); return m ? +m[1] + (+m[2]) / 60 : num(s); }
   function hms(mn) { var sec = Math.round((+mn || 0) * 60); return sec < 60 ? sec + ' s' : Math.floor(sec / 60) + ' min ' + (sec % 60 ? (sec % 60) + ' s' : ''); }
-  function costs(it) {
+  function costs(it) { return withIt(it, function () { return costs_(it); }); }
+  function costs_(it) {
     var rr = rowRate(it), mk = num(I().r.qMk), matC = it.stock ? it.stock.kg * eurKg() : 0;
     return { fix: (it.fix || 0) / 60 * rr.cost, v: (it.t || 0) / 60 * rr.cost + matC, mk: mk, rate: rr.cost, matC: matC };
   }
@@ -3603,12 +3647,88 @@ ${P}
     if (res.lathe !== lat) { var m2 = machFor(!!res.lathe); if (m2 !== mach) res = SFP()(code, Object.assign({ units: w && w.units }, m2)); }
     return res;
   }
+
+  /* ---------- disegni PDF: materiale, descrizione, finitura e misure dal cartiglio ---------- */
+  var pdfLib = null;
+  function pdfjs() {
+    if (pdfLib) return pdfLib;
+    return pdfLib = new Promise(function (ok, ko) {
+      if (window.pdfjsLib) return ok(window.pdfjsLib);
+      var sc = document.createElement('script'); sc.src = 'pdfjs/pdf.min.js';
+      sc.onload = function () { try { window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'pdfjs/pdf.worker.min.js'; ok(window.pdfjsLib); } catch (e) { ko(e); } };
+      sc.onerror = function () { pdfLib = null; ko(new Error('rete')); }; document.head.appendChild(sc);
+    });
+  }
+  var MATRX = [
+    ['inox', /AISI\s*[34]\d\d|\b1\.4\d{3}\b|INOX|STAINLESS|\bX\s?\d+\s?Cr/i],
+    ['ti', /TITANI|Ti\s*6\s*Al|\bTi\s*Gr/i],
+    ['leg', /\d{2}\s*Cr\s*Mo|\d{2}\s*Ni\s*Cr|\bCrMo|\bNiCr|\b1\.7\d{3}\b|\b1\.65\d\d\b|BONIFICAT/i],
+    ['all', /ALLUMIN|ALUMIN|\bEN\s*AW|\bAl\s*(Mg|Si|Cu|Zn)|ANTICORODAL|ERGAL|AVIONAL|\bAW\s*-?\s*\d{4}/i],
+    ['ott', /OTTONE|BRASS|MESSING|LAITON|\bCuZn|\bOT\s*5\d|\bCW\s*6\d\d/i],
+    ['ghisa', /GHISA|CAST\s*IRON|\bEN-?GJ|\bGS\s*\d{3}|\bG\s*2[05]\b/i],
+    ['pl', /\bPOM\b|DELRIN|NYLON|\bPA\s*6|\bPEEK\b|\bPTFE\b|TEFLON|\bPVC\b|\bPE\s*\d{3,4}\b|ACETAL|PLASTIC/i],
+    ['acc', /\bS\s*2[37]5|\bS\s*355|\bC\s*4[05]\b|\bFe\s*[35]\d0|\b11\s*S\s*Mn|\bSMnPb|\b1\.0\d{3}\b|ACCIAIO|\bSTEEL|\bSTAHL|\bACIER/i]
+  ];
+  function matFrom(s) { for (var i = 0; i < MATRX.length; i++) if (MATRX[i][1].test(s || '')) return MATRX[i][0]; return null; }
+  var LAB = {
+    mat: /^(MATERIALE|MATERIALI|MATERIAL|MATERIALS|WERKSTOFF|MAT[ÉE]RIAU|MATI[ÈE]RE)\b/i,
+    desc: /^(?!DESCRIZIONE\s+MP|DESCRIPTION\s+RM)(DESCRIZIONE|DESCRIPTION|DENOMINAZIONE|BENENNUNG|D[ÉE]SIGNATION|TITOLO|TITLE|DESCRIPCI[ÓO]N)\b/i,
+    mp: /^(DESCRIZIONE\s+MP|MATERIA\s+PRIMA|GREZZO|SEMILAVORATO|RAW\s+MATERIAL|ROHMATERIAL|BRUT)\b/i,
+    fin: /^(FINITURA|FINISH|TRATTAMENTO|TREATMENT|OBERFL[ÄA]CHE|ACABADO|TRAITEMENT)\b/i
+  };
+  var ANYLAB = /^(MATERIAL|MATERIALI|MATERIALE|MATERIALS|DESCRIZIONE|DESCRIPTION|FINITURA|FINISH|PESO|WEIGHT|CODICE|CODE|SCALA|SCALE|DATA|DATE|FIRMA|NOME FILE|FILE NAME|FOGLIO|SHEET|DISEGNATO|CONTROLLATO|APPROVATO|QR|TRATTAMENTO|Materials|Description|Weight|File name)\b/i;
+  var COARSE = { 3: 0.5, 4: 0.7, 5: 0.8, 6: 1, 8: 1.25, 10: 1.5, 12: 1.75, 14: 2, 16: 2, 18: 2.5, 20: 2.5, 22: 2.5, 24: 3, 27: 3, 30: 3.5, 33: 3.5, 36: 4, 42: 4.5, 48: 5 };
+  async function readPdf(file) {
+    var lib = await pdfjs(), buf = await file.arrayBuffer(), doc = await lib.getDocument({ data: new Uint8Array(buf), isEvalSupported: false }).promise;
+    var pg = await doc.getPage(1), vp = pg.getViewport({ scale: 1 }), tc = await pg.getTextContent(), H = vp.height;
+    var its = tc.items.filter(function (x) { return x.str && x.str.trim(); }).map(function (x) { return { s: x.str.trim(), x: x.transform[4], y: H - x.transform[5] }; });
+    var all = its.map(function (x) { return x.s; }).join(' ');
+    function below(re) {
+      var l = its.filter(function (x) { return re.test(x.s); })[0]; if (!l) return '';
+      var c = its.filter(function (x) { return x !== l && x.y > l.y + 2 && x.y < l.y + 32 && Math.abs(x.x - l.x) < 70 && !ANYLAB.test(x.s) && !/:\s*$/.test(x.s); })
+        .sort(function (a, b) { var sc = function (z) { return (z.y - l.y) + Math.abs(z.x - l.x) * 0.2; }; return sc(a) - sc(b); });
+      return c.length ? c[0].s : '';
+    }
+    var r = { mats: below(LAB.mat), desc: below(LAB.desc), fin: below(LAB.fin), mp: below(LAB.mp) };
+    // barra indicata nel cartiglio (es. "D.35 TONDO ...", "Ø35 barra")
+    var bm = /(?:\bD\.?\s*|[Ø⌀∅]\s*|DIAM\.?\s*)(\d{1,3}(?:[.,]\d)?)\b/i.exec(r.mp || '') || /(?:TONDO|BARRA|ROUND|BAR)\D{0,12}[Ø⌀∅D]\.?\s*(\d{1,3})/i.exec(all);
+    r.bar = bm ? num(bm[1]) : 0;
+    // filetti: M30x1, M8, 1/2" G ...
+    r.th = []; (all.match(/\bM\s?\d{1,3}(?:[.,]\d)?(?:\s*[xX×]\s*\d(?:[.,]\d{1,2})?)?\b/g) || []).forEach(function (z) {
+      var m = /M\s?(\d{1,3}(?:[.,]\d)?)(?:\s*[xX×]\s*(\d(?:[.,]\d{1,2})?))?/.exec(z), D = num(m[1]); if (!(D >= 3 && D <= 200)) return;
+      var P_ = m[2] ? num(m[2]) : (COARSE[D] || Math.max(0.5, Math.round(D * 0.12 * 4) / 4)); if (!r.th.some(function (q) { return q.D === D && q.p === P_; })) r.th.push({ D: D, p: P_, n: 'M' + f(D, D % 1 ? 1 : 0) + (m[2] ? '×' + f(P_, P_ % 1 ? (P_ * 10 % 1 ? 2 : 1) : 0) : '') });
+    });
+    r.mat = matFrom(r.mats) || matFrom(all);
+    if (!r.mats) { var mm = /(AISI\s*\d{3}L?|1\.4\d{3}|S\s*355\s*\w*|S\s*235\s*\w*|C\s*4[05]|42\s*Cr\s*Mo\s*4|39\s*Ni\s*Cr\s*Mo\s*3|EN\s*AW[\s-]*\d{4}\s*\w*|\bOT\s*5\d|CuZn\d+\w*|POM\w*|PEEK|Ti\s*6\s*Al\s*4\s*V)/i.exec(all); if (mm) r.mats = mm[1]; }
+    // misure: Ø e numeri fuori dal cartiglio (parte bassa del foglio)
+    var body = its.filter(function (x) { return x.y < H * 0.82; }), dia = [], nums = [];
+    body.forEach(function (x, i) {
+      var m = /^[Ø⌀∅]\s*(\d+(?:[.,]\d+)?)/.exec(x.s); if (m) dia.push(num(m[1]));
+      else if (/^[Ø⌀∅]$/.test(x.s) && body[i + 1]) { var m2 = /^(\d+(?:[.,]\d+)?)/.exec(body[i + 1].s); if (m2) dia.push(num(m2[1])); }
+      var n = /^(\d{1,4}(?:[.,]\d+)?)$/.exec(x.s); if (n) nums.push(num(n[1]));
+    });
+    if (!dia.length) { var d3 = all.match(/[Ø⌀∅]\s*\d+(?:[.,]\d+)?/g) || []; d3.forEach(function (z) { dia.push(num(z.replace(/[^\d.,]/g, ''))); }); }
+    r.D = dia.length ? Math.max.apply(null, dia) : 0; r.dias = dia.filter(function (v, i) { return v > 0 && dia.indexOf(v) === i; });
+    nums = nums.filter(function (v) { return v > 0 && v < 3000; }).sort(function (a, b) { return b - a; });
+    r.nums = nums; r.pages = doc.numPages;
+    return r;
+  }
+  // solo PDF: forma approssimata (cilindro o blocco pieni al 60 %) per una stima grossolana
+  function geoFromPdf(pd) {
+    var u = []; pd.nums.forEach(function (v) { if (u.indexOf(v) < 0) u.push(v); });
+    if (pd.D > 0) { var L = u.filter(function (v) { return v !== pd.D; })[0] || pd.D; var V = Math.PI / 4 * pd.D * pd.D * L * 0.6; return { V: V, A: Math.PI * pd.D * L * 1.4, dim: [L, pd.D, pd.D], rot: { a: 0, fr: 1, D: pd.D, L: L }, sides: 1, rough: true }; }
+    if (u.length >= 3) { var d = u.slice(0, 3); return { V: d[0] * d[1] * d[2] * 0.6, A: 2 * (d[0] * d[1] + d[1] * d[2] + d[0] * d[2]) * 1.4, dim: d, rot: null, sides: 2, rough: true }; }
+    return null;
+  }
   async function readFile(file) {
     var ext = (file.name.split('.').pop() || '').toLowerCase(), it = { id: 'f' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), name: file.name, err: '' };
     try {
       if (/^(step|stp|stl|igs|iges)$/.test(ext)) {
         if (file.size > 80 * 1024 * 1024) throw new Error('big');
         var tr = await I().ui(file); it.geo = analyse(tr); if (it.geo.rot) it.geo.prof = profile(tr, it.geo); it.kind = it.geo.rot ? 'tn' : 'fr'; it.src = 'sol';
+      } else if (ext === 'pdf') {
+        if (file.size > 40 * 1024 * 1024) throw new Error('big');
+        it.pdf = await readPdf(file); it.src = 'pdf'; it.kind = 'pdf';
       } else if (ext === 'dxf') {
         if (file.size > 30 * 1024 * 1024) throw new Error('big');
         it.dxf = await file.text(); if (/^AutoCAD Binary DXF/.test(it.dxf)) throw new Error('read');
@@ -3634,6 +3754,14 @@ ${P}
       s.iso.sec += p.iso.sec; s.iso.progs.push(p.name); s.kind = p.iso.lathe ? 'tn' : 'fr';
       s.t = s.iso.sec / 60 + par(p.iso.lathe ? 'tn' : 'fr', 'lu') * s.iso.progs.length; s.setups = s.iso.progs.length; s.fix = fixFor(p.iso.lathe ? 'tn' : 'fr', s.iso.progs.length);
       s.src = 'isoS'; p.merged = s.id;
+    });
+    // disegno PDF con lo stesso nome: materiale, descrizione e finitura passano alla riga del solido/programma
+    S.items.filter(function (x) { return x.pdf && !x.err && !x.merged; }).forEach(function (p) {
+      var b = base(p.name), s2 = S.items.filter(function (x) { return x !== p && !x.pdf && !x.merged && !x.err && (x.geo || x.iso) && (stem(x.name).toLowerCase() === stem(p.name).toLowerCase() || base(x.name) === b); })[0];
+      if (s2) { s2.pd = p.pdf; if (p.pdf.mat && !s2.matSet) s2.mat = p.pdf.mat; p.merged = s2.id; return; }
+      // PDF da solo
+      p.pd = p.pdf; if (p.pdf.mat) p.mat = p.pdf.mat; p.geo = geoFromPdf(p.pdf);
+      if (p.geo) { p.kind = p.geo.rot ? 'tn' : 'fr'; p.src = 'pdfOnly'; } else { p.kind = 'no'; p.err = t('pdfNoDims'); }
     });
     S.items = S.items.filter(function (x) { return !x.merged; });
   }
@@ -3679,6 +3807,7 @@ ${P}
     if (it.kind === 'no') return h + '</div>';
     if (it.kind === 'lz') return h + '<div class="qff-grid" style="grid-template-columns:repeat(auto-fit,minmax(120px,180px))"><label>' + t('lzQty') + inp('qlq_' + k, it.lzq, '', 'numeric') + '</label></div><div class="note" style="margin:0">' + esc(t('calcLz')) + '</div></div>';
     var g = it.geo, kv = [];
+    if (it.pd) kv.push(['PDF', [it.pd.desc, it.pd.mats, it.pd.fin].filter(Boolean).join(' · ') || '—']);
     if (g) kv.push([t('dims'), it.kind === 'tn' && g.rot ? 'Ø' + f(g.rot.D, 1) + ' × ' + f(g.rot.L, 1) + ' mm' : g.dim.map(function (x) { return f(x, 1); }).join(' × ') + ' mm']);
     if (it.stock) kv.push([t('stock'), it.stock.txt + ' · ' + f(it.stock.kg, 2) + ' kg']);
     if (it.iso) kv.push(['ISO', f(it.iso.sec / 60, 1) + ' min' + (it.iso.progs ? ' (' + it.iso.progs.join(', ') + ')' : '')]);
@@ -3686,6 +3815,7 @@ ${P}
     var opsH = '<div id="qo_' + k + '">' + opsHtml(it) + '</div>';
     h += '<div class="qff-kv">' + kv.map(function (x) { return '<span>' + esc(x[0]) + ': <b>' + esc(x[1]) + '</b></span>'; }).join('') + '</div>';
     h += opsH;
+    h += '<div class="qff-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,320px));margin-top:2px"><label>' + t('rowMat') + sel('qx_' + k, [['', t('matGen') + ' (' + t('mats')[P.mat] + ')']].concat(MATS.map(function (m) { return [m.k, t('mats')[m.k]]; })), it.mat || '') + '</label>' + (it.kind === 'tn' && it.geo && !it.iso ? '<label>' + t('loadL') + sel('qy_' + k, [['bar', t('loadBar')], ['man', t('loadMan')]], loadOf(it)) + '</label>' : '') + '</div>';
     var rr = rowRate(it), rs = rates();
     h += '<div class="qff-grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">' +
       (rs.length ? '<label>' + t('mach') + sel('qm_' + k, rs.map(function (x) { return [x.id, x.name || x.id]; }), rr.row ? rr.row.id : '') + '</label>' : '') +
@@ -3700,8 +3830,8 @@ ${P}
     var S_ = I(), hasLz = S.items.some(function (x) { return x.kind === 'lz'; }), cur = null; try { cur = S_.Aa(); } catch (e) {}
     var h = '<div class="qff" role="dialog" aria-modal="true" aria-label="' + esc(t('title')) + '"><div class="qff-head"><h2>' + esc(t('title')) + '</h2><button class="qff-x" data-qff="close" aria-label="' + esc(t('cancel')) + '">×</button></div>' +
       '<div class="note">' + esc(t('lead')) + '</div>' +
-      '<div class="qff-drop" id="qffDrop"><label class="btn primary" for="qffIn" style="display:inline-flex;flex-direction:row;color:var(--accent-ink,#fff)">' + esc(t('pick')) + '</label><div class="note" style="margin:6px 0 0">' + esc(t('drop')) + ' · STEP · STP · IGES · STL · DXF · NC · TAP · ISO</div>' +
-      '<input id="qffIn" type="file" multiple hidden accept=".step,.stp,.igs,.iges,.stl,.dxf,.nc,.tap,.iso,.txt,.min,.mpf,.spf,.h,.cnc,.ngc,.eia,.ptp"></div>' +
+      '<div class="qff-drop" id="qffDrop"><label class="btn primary" for="qffIn" style="display:inline-flex;flex-direction:row;color:var(--accent-ink,#fff)">' + esc(t('pick')) + '</label><div class="note" style="margin:6px 0 0">' + esc(t('drop')) + ' · STEP · STP · IGES · STL · DXF · PDF · NC · TAP · ISO</div>' +
+      '<input id="qffIn" type="file" multiple hidden accept=".step,.stp,.igs,.iges,.stl,.dxf,.pdf,.nc,.tap,.iso,.txt,.min,.mpf,.spf,.h,.cnc,.ngc,.eia,.ptp"></div>' +
       (S.busy ? '<div class="qff-busy">' + esc(S.busy) + '</div>' : '');
     h += '<div class="qff-grid"><label>' + t('mat') + sel('qffMat', MATS.map(function (m) { return [m.k, t('mats')[m.k]]; }), P.mat) + '</label><label>' + t('eurkg') + inp('qffEur', f(eurKg(), 2)) + '</label><label>' + t('qty') + inp('qffQty', P.qty, t('qtyPh'), 'text') + '</label></div>';
     if (hasLz) {
@@ -3713,7 +3843,7 @@ ${P}
     if (S.items.some(function (x) { return x.geo; })) {
       var m = mat();
       h += '<details class="qff-box"' + (S.adv ? ' open' : '') + ' id="qffAdv"><summary style="cursor:pointer;font-weight:700">' + esc(t('adv')) + '</summary><div class="note">' + esc(t('advNote')) + '</div>' +
-        '<b class="h">' + esc(t('kind').tn) + ' · ' + esc(t('mats')[m.k]) + '</b><div class="qff-grid"><label>' + t('cVr') + inp('qc_vr', f(cut('vr'), 0)) + '</label><label>' + t('cFr') + inp('qc_fr', f(cut('fr'), 2)) + '</label><label>' + t('cAp') + inp('qc_ap', f(cut('ap'), 1)) + '</label><label>' + t('cVf') + inp('qc_vf', f(cut('vf'), 0)) + '</label><label>' + t('cFf') + inp('qc_ff', f(cut('ff'), 2)) + '</label><label>' + t('cVd') + inp('qc_vd', f(cut('vd'), 0)) + '</label><label>' + t('cFd') + inp('qc_fd', f(cut('fd'), 2)) + '</label><label>' + t('cRpm') + inp('qffRpm', f(nmax(), 0), '', 'numeric') + '</label><label>' + t('cTc') + inp('qa_tn_tc', f(par('tn', 'tc'), 2)) + '</label><label>' + t('pLu') + inp('qa_tn_lu', f(par('tn', 'lu'), 1)) + '</label><label>' + t('pCam') + inp('qa_tn_cam', f(par('tn', 'cam'), 0)) + '</label><label>' + t('pSet') + inp('qa_tn_set', f(par('tn', 'set'), 0)) + '</label><label>' + t('calT') + inp('qffKT', f(P.kT, 2)) + '</label></div>' +
+        '<b class="h">' + esc(t('kind').tn) + ' · ' + esc(t('mats')[m.k]) + '</b><div class="qff-grid"><label>' + t('cVr') + inp('qc_vr', f(cut('vr'), 0)) + '</label><label>' + t('cFr') + inp('qc_fr', f(cut('fr'), 2)) + '</label><label>' + t('cAp') + inp('qc_ap', f(cut('ap'), 1)) + '</label><label>' + t('cVf') + inp('qc_vf', f(cut('vf'), 0)) + '</label><label>' + t('cFf') + inp('qc_ff', f(cut('ff'), 2)) + '</label><label>' + t('cVd') + inp('qc_vd', f(cut('vd'), 0)) + '</label><label>' + t('cFd') + inp('qc_fd', f(cut('fd'), 2)) + '</label><label>' + t('cRpm') + inp('qffRpm', f(nmax(), 0), '', 'numeric') + '</label><label>' + t('cTc') + inp('qa_tn_tc', f(par('tn', 'tc'), 2)) + '</label><label>' + t('pLu') + inp('qa_tn_lu', f(par('tn', 'lu'), 1)) + '</label><label>' + t('pLm') + inp('qa_tn_lm', f(par('tn', 'lm'), 2)) + '</label><label>' + t('pCam') + inp('qa_tn_cam', f(par('tn', 'cam'), 0)) + '</label><label>' + t('pSet') + inp('qa_tn_set', f(par('tn', 'set'), 0)) + '</label><label>' + t('calT') + inp('qffKT', f(P.kT, 2)) + '</label></div>' +
         '<b class="h" style="margin-top:8px">' + esc(t('kind').fr) + ' · ' + esc(t('mats')[m.k]) + '</b><div class="qff-grid"><label>' + t('pV') + inp('qa_fr_v', f(par('fr', 'v'), 0)) + '</label><label>' + t('pA') + inp('qa_fr_a', f(par('fr', 'a'), 0)) + '</label><label>' + t('pLuF') + inp('qa_fr_lu', f(par('fr', 'lu'), 1)) + '</label><label>' + t('pCam') + inp('qa_fr_cam', f(par('fr', 'cam'), 0)) + '</label><label>' + t('pSetF') + inp('qa_fr_set', f(par('fr', 'set'), 0)) + '</label><label>' + t('calF') + inp('qffKF', f(P.kF, 2)) + '</label></div>' +
         '<div class="note" style="margin:6px 0 0">' + esc(t('calNote')) + '</div><button class="btn" data-qff="advReset" style="margin-top:6px">' + esc(t('advReset')) + '</button></details>';
     }
@@ -3769,6 +3899,8 @@ ${P}
     if (m) {
       var it = S.items[+m[2]]; if (!it) return;
       if (m[1] === 'k') { if (!commit) return; it.kind = v; it.edT = it.edS = it.edF = false; it.rid = null; refresh(it); draw(); return; }
+      if (m[1] === 'y') { it.load = v; P.load = v; save(); it.edT = false; refresh(it); draw(); return; }
+      if (m[1] === 'x') { it.mat = v || null; it.matSet = true; it.edT = false; refresh(it); draw(); return; }
       if (m[1] === 'm') { it.rid = v; var rw = rowRate(it), ri = document.getElementById('qr_' + m[2]); if (ri) ri.value = f(rw.cost, 2); upd(+m[2]); return; }
       if (m[1] === 'r') { var x0 = num(v), row = rowRate(it).row; if (!row || String(v).trim() === '' || !(x0 >= 0)) return; row.cost = x0; I().ze(); S.items.forEach(function (o, k2) { if (k2 !== +m[2]) { var oi = document.getElementById('qr_' + k2), orr = rowRate(o); if (oi && orr.row === row) oi.value = f(x0, 2); } upd(k2); }); return; }
       if (m[1] === 't') { if (String(v).trim() === '') return; it.t = mins(v); it.edT = true; }
@@ -3780,7 +3912,7 @@ ${P}
     var c2 = /^qc_(vr|fr|ap|vf|ff|vd|fd)$/.exec(id);
     if (c2) { var y = num(v); if (!(y > 0)) return; P.cut = P.cut || {}; var cc = P.cut[mat().k] = P.cut[mat().k] || {}; cc[c2[1]] = y; save(); updAll(); return; }
     if (id === 'qffRpm') { var rp = num(v); if (rp > 0) { P.rpm = rp; save(); updAll(); } return; }
-    var a = /^qa_(tn|fr)_(v|a|lu|cam|set|tc)$/.exec(id);
+    var a = /^qa_(tn|fr)_(v|a|lu|lm|cam|set|tc)$/.exec(id);
     if (a) {
       var x = num(v); if (!(x >= 0) || String(v).trim() === '') return;
       if (a[2] === 'v' || a[2] === 'a') { P.mx = P.mx || {}; var mm = P.mx[mat().k] = P.mx[mat().k] || {}; if (x > 0) mm[a[2] + (a[1] === 'tn' ? 'T' : 'F')] = x; }
@@ -3798,18 +3930,20 @@ ${P}
   }
 
   /* ---------- creazione del preventivo ---------- */
-  function rowFor(it, qlang) {
+  function rowFor(it, qlang) { return withIt(it, function () { return rowFor_(it, qlang); }); }
+  function rowFor_(it, qlang) {
     var c = costs(it), m = mat(), lg = qlang === 'it' ? 'it' : LG() === 'it' ? 'en' : LG();
     var TT = function (k, l) { var x = T[l] || T.en; return x[k] != null ? x[k] : T.en[k]; };
     var dd = function (l) {
       var g = it.geo, loc2 = l === 'en' ? 'en-GB' : l === 'it' ? 'it-IT' : loc(), ff = function (x, d) { return (+x).toLocaleString(loc2, { maximumFractionDigits: d }); };
+      if (it.pd && it.pd.desc) return it.pd.desc + (g && g.rot && !g.rough ? ' Ø' + ff(g.rot.D, 1) + ' × ' + ff(g.rot.L, 1) + ' mm' : '');
       if (!g) return TT('fromIso', l) + stem(it.name);
       return it.kind === 'tn' && g.rot ? TT('turned', l) + ' Ø' + ff(g.rot.D, 1) + ' × ' + ff(g.rot.L, 1) + ' mm' : TT('milled', l) + ' ' + g.dim.slice().sort(function (a, b) { return b - a; }).map(function (x) { return ff(x, 1); }).join(' × ') + ' mm';
     };
     var oth = LG() === 'it' || LG() === 'en' ? 'en' : LG(); // nelle pagine tradotte il ramo «en» del preventivo è la lingua della pagina
-    var gen = { it: { desc: dd('it'), mat: it.stock ? TT('mats', 'it')[m.k] : '' }, en: { desc: dd(oth), mat: it.stock ? TT('mats', oth)[m.k] : '' } };
-    var info = (it.src === 'sol' ? t('infoSol') : t('infoIso')) + t('cyc') + f(it.t, 1) + t('perPz') + (it.kind === 'fr' ? t('plc') + it.setups : '') + t('fixW') + f(it.fix, 0) + ' min' + t('rate') + f(c.rate, 2) + ' €/h' +
-      (it.stock ? t('stockW') + it.stock.txt + ' ' + f(it.stock.kg, 2) + ' kg × ' + f(eurKg(), 2) + ' €/kg' : '') + t('mk') + f(c.mk, 0) + ' %';
+    var pm = it.pd && it.pd.mats; var gen = { it: { desc: dd('it'), mat: pm || (it.stock ? TT('mats', 'it')[m.k] : '') }, en: { desc: dd(oth), mat: pm || (it.stock ? TT('mats', oth)[m.k] : '') } };
+    var info = (it.src === 'iso' || it.src === 'isoS' ? t('infoIso') : it.src === 'pdfOnly' ? cap(t('src').pdfOnly) : t('infoSol')) + t('cyc') + f(it.t, 1) + t('perPz') + (it.kind === 'tn' && it.ph2 && !it.edT ? ' (' + t('ph2') + ' ' + f(it.ph2 * (num(P.kT) || 1), 1) + ' min)' : '') + (it.kind === 'fr' ? t('plc') + it.setups : '') + t('fixW') + f(it.fix, 0) + ' min' + t('rate') + f(c.rate, 2) + ' €/h' +
+      (it.stock ? t('stockW') + it.stock.txt + ' ' + f(it.stock.kg, 2) + ' kg × ' + f(eurKg(), 2) + ' €/kg' : '') + t('mk') + f(c.mk, 0) + ' %' + (it.pd && it.pd.fin ? ' · ' + t('finW') + it.pd.fin : '');
     return {
       code: stem(it.name).slice(0, 40), desc: gen[qlang === 'it' ? 'it' : 'en'].desc, mat: gen[qlang === 'it' ? 'it' : 'en'].mat, gen: gen,
       qty: qtys().join(', '), um: 'pz', w: it.geo ? String(Math.round(it.geo.V * m.rho / 1e3) / 1e3).replace('.', lg === 'en' ? '.' : ',') : '',
