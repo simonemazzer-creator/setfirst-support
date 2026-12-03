@@ -4832,35 +4832,40 @@ ${P}
     for (var c = 0; c < cache.length; c++) if (cache[c].k === key) return cache[c].R;
     var R0 = P(txt, a, t), o0 = openN(R0), best = R0, bo = o0, note = '';
     if (o0 > 0) {
-      var L = txt.split(/\r?\n/), s = -1, e = -1;
+      var L = txt.split(/\r?\n/), secs = [], sa = -1;
       for (var i = 0; i + 1 < L.length; i += 2) {
-        if (L[i].trim() === '2' && L[i + 1].trim() === 'ENTITIES' && s < 0) s = i + 2;
-        else if (s >= 0 && L[i].trim() === '0' && L[i + 1].trim() === 'ENDSEC') { e = i; break; }
+        var c0 = L[i].trim(), v0 = L[i + 1].trim();
+        if (c0 === '2' && (v0 === 'ENTITIES' || v0 === 'BLOCKS') && sa < 0 && i >= 2 && L[i - 1].trim() === 'SECTION') sa = i + 2;
+        else if (sa >= 0 && c0 === '0' && v0 === 'ENDSEC') { secs.push([sa, i]); sa = -1; }
       }
-      if (s > 0 && e > s) {
-        var ents = [], cur = null;
-        for (var k = s; k < e; k += 2) {
+      var ents = [];
+      secs.forEach(function (r) {
+        var cur = null;
+        for (var k = r[0]; k < r[1]; k += 2) {
           var g = L[k].trim(), v = L[k + 1].trim();
-          if (g === '0') { cur = { a: k, b: e, ty: v, col: 'L' }; if (ents.length) ents[ents.length - 1].b = k; ents.push(cur); }
+          if (g === '0') { if (cur) cur.b = k; cur = { a: k, b: r[1], ty: v, col: 'L' }; ents.push(cur); }
           else if (cur && g === '62' && cur.col === 'L') cur.col = 'c' + v;
           else if (cur && g === '420') cur.col = 't' + v;
           else if (cur && cur.ty === 'LINE' && /^(10|20|11|21)$/.test(g)) { cur['p' + g] = +v; }
         }
+      });
+      if (ents.length) {
         ents.forEach(function (x) { if (x.ty === 'LINE' && Math.hypot((x.p10 || 0) - (x.p11 || 0), (x.p20 || 0) - (x.p21 || 0)) < 0.1) x.zero = 1; });
         var geo = /^(LINE|ARC|CIRCLE|SPLINE|LWPOLYLINE|POLYLINE|ELLIPSE)$/, cnt = {};
-        ents.forEach(function (x) { if (geo.test(x.ty)) cnt[x.col] = (cnt[x.col] || 0) + 1; });
+        ents.forEach(function (x) { if (geo.test(x.ty) && x.col !== 'c0' && x.col !== 'c256') cnt[x.col] = (cnt[x.col] || 0) + 1; });
         var cols = Object.keys(cnt).sort(function (p, q) { return cnt[q] - cnt[p]; });
         var cand = [[]].concat(cols.slice(1).map(function (x) { return [x]; }));
         if (cols.length > 2) cand.push(cols.slice(1));
         cand.forEach(function (drop) {
           if (bo === 0) return;
           if (!drop.length && !ents.some(function (x) { return x.zero; })) return;
-          var out = L.slice(0, s), n = 0;
-          ents.forEach(function (x) { if (x.zero || geo.test(x.ty) && drop.indexOf(x.col) >= 0) { n++; return; } for (var j = x.a; j < x.b; j++) out.push(L[j]); });
-          out = out.concat(L.slice(e));
+          var skip = new Uint8Array(L.length), n = 0;
+          ents.forEach(function (x) { if (x.zero || geo.test(x.ty) && drop.indexOf(x.col) >= 0) { n++; for (var j = x.a; j < x.b; j++) skip[j] = 1; } });
+          if (!n) return;
+          var out = []; for (var j = 0; j < L.length; j++) if (!skip[j]) out.push(L[j]);
           var R; try { R = P(out.join('\n'), a, t); } catch (z) { return; }
           var on = openN(R);
-          if (n && on < bo && R.loops.length) { best = R; bo = on; note = n; }
+          if (on < bo && R.loops.length) { best = R; bo = on; note = n; }
         });
       }
     }
